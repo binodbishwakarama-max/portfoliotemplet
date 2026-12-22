@@ -1,0 +1,1052 @@
+<!doctype html>
+<!--
+  Portfolio of Binod Bishwakarma — AI/ML & Full-Stack Engineer, Bengaluru.
+  Design & code template: Kitfell by 8B (https://8b.com/templates/kitfell/)
+  Source: https://github.com/8bsite/outdoor-gear-rental-website-template
+  Copyright (c) 2026 8B (https://8b.com/). MIT License: free for any use; the only condition is to keep this notice.
+  Photos: Own portraits & Pexels License (see CREDITS.md) · Fonts: Google Fonts (OFL)
+  One HTML file, no build step. Scroll motion: CSS scroll-driven animations and an inline script, no libraries.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Binod Bishwakarma — AI/ML &amp; Full-Stack Engineer</title>
+<meta name="description" content="Portfolio of Binod Bishwakarma, an AI/ML and Full-Stack Engineer in Bengaluru building fine-tuned LLM systems, hybrid RAG pipelines, multi-tenant SaaS, and offline-first PWAs.">
+<meta name="generator" content="8B Templates">
+<link rel="canonical" href="https://build-with-binod-portfolio.vercel.app/">
+<meta name="author" content="Binod Bishwakarma">
+<meta name="theme-color" content="#ecf1f5">
+<link rel="preload" as="image" href="binod-portrait.webp" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Binod Bishwakarma",
+  "jobTitle": "AI/ML & Full-Stack Engineer",
+  "url": "https://build-with-binod-portfolio.vercel.app/",
+  "image": "https://build-with-binod-portfolio.vercel.app/og-image.jpg",
+  "email": "mailto:binodbishwakarama@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "addressCountry": "IN"
+  },
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Dayananda Sagar University"
+  },
+  "sameAs": [
+    "https://github.com/binodbishwakarama-max",
+    "https://linkedin.com/in/binodbishwakarama",
+    "https://www.instagram.com/buildwithbinod/",
+    "https://www.youtube.com/channel/UC-XwEdS8YNQbaM4HCs3PyMQ",
+    "https://x.com/imBinodB",
+    "https://huggingface.co/spaces/Vinod8848/prism-review"
+  ]
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Binod Bishwakarma — AI/ML &amp; Full-Stack Engineer">
+<meta property="og:description" content="Fine-tuned LLM code review, hybrid retrieval, multi-tenant WhatsApp CRM, and multilingual AI healthcare PWAs built in Bengaluru.">
+<meta property="og:url" content="https://build-with-binod-portfolio.vercel.app/">
+<meta property="og:image" content="https://build-with-binod-portfolio.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1376">
+<meta property="og:image:height" content="768">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Binod Bishwakarma — AI/ML &amp; Full-Stack Engineer">
+<meta name="twitter:description" content="Fine-tuned LLM code review, hybrid retrieval, multi-tenant WhatsApp CRM, and multilingual AI healthcare PWAs built in Bengaluru.">
+<meta name="twitter:image" content="https://build-with-binod-portfolio.vercel.app/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%232B3BFF'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23FFFFFF'%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com" crossorigin>
+<link rel="dns-prefetch" href="https://images.pexels.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+<link rel="preload" href="https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcExN8hA.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/nationalpark/v4/GftD7vJOtg4NO-gmoY4nmcqP01oVTw.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family: 'Golos Text';font-style: normal;font-weight: 400 600;font-display: swap;src: url(https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcEx58hLxR.woff2) format('woff2');unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family: 'Golos Text';font-style: normal;font-weight: 400 600;font-display: swap;src: url(https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcExd8hLxR.woff2) format('woff2');unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family: 'Golos Text';font-style: normal;font-weight: 400 600;font-display: swap;src: url(https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcEx18hLxR.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family: 'Golos Text';font-style: normal;font-weight: 400 600;font-display: swap;src: url(https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcExN8hA.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family: 'National Park';font-style: normal;font-weight: 400 800;font-display: swap;src: url(https://fonts.gstatic.com/s/nationalpark/v4/GftD7vJOtg4NO-gmoY4nmcqP01UVTyX-.woff2) format('woff2');unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family: 'National Park';font-style: normal;font-weight: 400 800;font-display: swap;src: url(https://fonts.gstatic.com/s/nationalpark/v4/GftD7vJOtg4NO-gmoY4nmcqP01QVTyX-.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family: 'National Park';font-style: normal;font-weight: 400 800;font-display: swap;src: url(https://fonts.gstatic.com/s/nationalpark/v4/GftD7vJOtg4NO-gmoY4nmcqP01oVTw.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+<style data-8b-part="layers">@layer tokens,base,atoms,layout,sections,scenes;</style>
+<style data-8b-part="tokens">@layer tokens{:root{--color-1: #ECF1F5;--color-2: #06132E;--color-3: #2B3BFF;--color-4: #B4DDF8;--color-5: #FFFFFF;--color-6: #4C5A70;--color-7: #A7B4CA;--color-8: #DDEBF6;--font-1: "National Park","National Park Fallback",Arial,sans-serif;--font-2: "Golos Text","Golos Text Fallback",Arial,sans-serif;--radius-1: 999px;--radius-2: 28px;--radius-3: 18px;--shadow-1: 0 34px 60px -34px color-mix(in srgb,var(--color-2) 55%,transparent);--shadow-2: 0 0 0 6px var(--color-3);--space-1: clamp(16px,3.2vw,44px);--space-2: clamp(96px,11vw,168px)}}</style>
+<style data-8b-part="base">@layer base{@font-face{font-family: "National Park Fallback";src: local("Arial Black"),local("Arial-Black"),local("Arial Bold");font-weight: 800 1000;size-adjust: 86%;ascent-override: 120.1%;descent-override: 35%;line-gap-override: 0%}@font-face{font-family: "National Park Fallback";src: local("Arial"),local("ArialMT"),local("Helvetica");font-weight: 100 549;size-adjust: 100.7%;ascent-override: 102.3%;descent-override: 29.8%;line-gap-override: 0%}@font-face{font-family: "Golos Text Fallback";src: local("Arial"),local("ArialMT"),local("Helvetica");font-weight: 100 549;size-adjust: 108.1%;ascent-override: 90.7%;descent-override: 20.4%;line-gap-override: 0%}@font-face{font-family: "Golos Text Fallback";src: local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold");font-weight: 550 799;size-adjust: 100.2%;ascent-override: 97.8%;descent-override: 22%;line-gap-override: 0%}*,*::before,*::after{box-sizing: border-box}html{-webkit-text-size-adjust: 100%;text-size-adjust: 100%}body{margin: 0;background: var(--color-1);color: var(--color-2);overflow-x: clip}img{display: block;max-width: 100%}h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin: 0}ul,ol{padding: 0;list-style: none}a{color: inherit}button,input{font: inherit;color: inherit}:focus-visible{outline: 3px solid var(--color-3);outline-offset: 3px}.visually-hidden{position: absolute;width: 1px;height: 1px;margin: -1px;padding: 0;overflow: hidden;clip-path: inset(50%);white-space: nowrap;border: 0}.skip{position: absolute;left: 12px;top: -80px;z-index: 100;padding: 12px 18px;border-radius: var(--radius-1);background: var(--color-5);color: var(--color-2)}.skip:focus-visible{top: 12px}}</style>
+<style data-8b-part="8b-style">@property --i{syntax: '<number>';inherits: true;initial-value: 0}@property --n{syntax: '<number>';inherits: true;initial-value: 0}@layer base{[data-8b-items] > *{--i: calc(sibling-index() - 1);--n: sibling-count()}}</style>
+<style data-8b-part="system">@layer atoms{.m-text{font-family: var(--font-2);font-size: 17px;font-weight: 400;line-height: 1.55;letter-spacing: 0;text-transform: none;font-style: normal}.m-text-2{font-family: var(--font-1);font-size: clamp(38px,4.6vw,66px);font-weight: 400;line-height: 1;letter-spacing: -0.035em;text-transform: none;font-style: normal}.m-text-3{font-family: var(--font-1);font-size: 120px;font-weight: 800;line-height: 0.82;letter-spacing: -0.045em;text-transform: none;font-style: normal}.m-text-4{font-family: var(--font-1);font-size: 25px;font-weight: 500;line-height: 1.1;letter-spacing: -0.02em;text-transform: none;font-style: normal}.m-text-5{font-family: var(--font-2);font-size: 14px;font-weight: 500;line-height: 1.35;letter-spacing: 0.01em;text-transform: none;font-style: normal}.m-text-6{font-family: var(--font-1);font-size: clamp(28px,3.2vw,46px);font-weight: 400;line-height: 1.08;letter-spacing: -0.028em;text-transform: none;font-style: normal}.m-text-7{font-family: var(--font-2);font-size: 15px;font-weight: 400;line-height: 1.5;letter-spacing: 0;text-transform: none;font-style: normal;color: var(--color-6)}.m-text-8{font-family: var(--font-2);font-size: 15px;font-weight: 400;line-height: 1.5;letter-spacing: 0;text-transform: none;font-style: normal;color: var(--color-7)}.m-btn{position: relative;isolation: isolate;display: inline-flex;align-items: center;gap: 16px;min-height: 56px;padding: 6px 6px 6px 26px;border: 0;border-radius: var(--radius-1);background: var(--color-5);color: var(--color-2);font-family: var(--font-2);font-size: 16px;font-weight: 600;line-height: 1.2;letter-spacing: 0;text-transform: none;font-style: normal;text-decoration: none;overflow: hidden;cursor: pointer;box-shadow: var(--shadow-1)}.m-btn::before{content: "";position: absolute;inset: 0;z-index: -1;background: var(--color-3);clip-path: circle(22px at calc(100% - 28px) 50%);transition: clip-path 0.6s cubic-bezier(0.7,0,0.2,1)}.m-btn__label{white-space: nowrap;transition: color 0.35s ease 0.08s}.m-btn__disc{display: grid;place-items: center;width: 44px;height: 44px;flex: none;color: var(--color-5)}.m-btn__disc svg{fill: none;stroke: currentColor;stroke-width: 2;stroke-linecap: round;stroke-linejoin: round;transition: transform 0.5s cubic-bezier(0.7,0,0.2,1)}@media (hover: hover){.m-btn:hover::before{clip-path: circle(150% at calc(100% - 28px) 50%)}.m-btn:hover .m-btn__label{color: var(--color-5)}.m-btn:hover .m-btn__disc svg{transform: translateX(4px)}}.m-round{display: inline-grid;place-items: center;width: 46px;height: 46px;flex: none;padding: 0;border: 0;border-radius: 50%;background: var(--color-8);color: var(--color-2);overflow: hidden;text-decoration: none;cursor: pointer;transition: background-color 0.3s,color 0.3s}.m-round svg{fill: none;stroke: currentColor;stroke-width: 2;stroke-linecap: round;stroke-linejoin: round}@media (hover: hover){.m-round:hover{background: var(--color-3);color: var(--color-5)}.m-round:hover svg{animation: m-round-cross 0.55s cubic-bezier(0.7,0,0.2,1)}}@keyframes m-round-cross{45%{transform: translateX(140%)}46%{transform: translateX(-140%)}100%{transform: translateX(0)}}.m-link{color: inherit;text-decoration: none;background: linear-gradient(var(--color-8),var(--color-8)) 0 100% / 100% 2px no-repeat;padding: 0 2px;transition: background-size 0.45s cubic-bezier(0.7,0,0.2,1)}@media (hover: hover){.m-link:hover{background-size: 100% 100%}}.m-link-3{color: inherit;text-decoration: none;background: linear-gradient(var(--color-3),var(--color-3)) 0 100% / 100% 2px no-repeat;padding: 0 2px;transition: background-size 0.45s cubic-bezier(0.7,0,0.2,1)}@media (hover: hover){.m-link-3:hover{background-size: 100% 100%}}.m-link-2{position: relative;isolation: isolate;display: inline-flex;align-items: center;min-height: 44px;padding: 0 18px;border-radius: var(--radius-1);overflow: hidden;background: color-mix(in srgb,var(--color-5) 80%,transparent);-webkit-backdrop-filter: blur(12px);backdrop-filter: blur(12px);color: var(--color-2);font-family: var(--font-2);font-size: 15px;font-weight: 500;line-height: 1;letter-spacing: 0;text-transform: none;font-style: normal;text-decoration: none;transition: color 0.3s ease 0.05s}.m-link-2::before{content: "";position: absolute;inset: 0;z-index: -1;background: var(--color-3);clip-path: inset(calc(100% - 3px) 22% 0 22%);opacity: 0;transition: clip-path 0.45s cubic-bezier(0.7,0,0.2,1),opacity 0.2s}@media (hover: hover){.m-link-2:hover{color: var(--color-5)}.m-link-2:hover::before{clip-path: inset(0 0 0 0);opacity: 1}}.m-surface{background: var(--color-5);color: var(--color-2);border-radius: var(--radius-2);box-shadow: var(--shadow-1)}.m-surface-2{background: color-mix(in srgb,var(--color-5) 7%,var(--color-2));color: var(--color-5);border-radius: var(--radius-2);border: 1px solid color-mix(in srgb,var(--color-5) 12%,transparent)}.m-badge{display: inline-flex;align-items: center;min-height: 30px;padding: 4px 12px;border-radius: var(--radius-1);background: var(--color-8);color: var(--color-2);font-family: var(--font-2);font-size: 13px;font-weight: 500;line-height: 1.2;letter-spacing: 0;text-transform: none;font-style: normal}.m-badge-2{display: inline-flex;align-items: center;min-height: 30px;padding: 4px 12px;border-radius: var(--radius-1);background: color-mix(in srgb,var(--color-5) 10%,transparent);color: var(--color-5);font-family: var(--font-2);font-size: 13px;font-weight: 500;line-height: 1.2;letter-spacing: 0;text-transform: none;font-style: normal}.m-field{min-height: 56px;width: 100%;padding: 0 24px;border: 1px solid color-mix(in srgb,var(--color-5) 35%,transparent);border-radius: var(--radius-1);background: color-mix(in srgb,var(--color-5) 6%,transparent);color: inherit;font-family: var(--font-2);font-size: 16px;font-weight: 400;line-height: 1.2;letter-spacing: 0;text-transform: none;font-style: normal}.m-field::placeholder{color: var(--color-7)}}</style>
+<style data-8b-part="section:navigation">@layer sections{#navigation{position: fixed;inset: 0 0 auto 0;z-index: 50;display: flex;align-items: center;justify-content: space-between;gap: 12px;padding: 16px var(--space-1);pointer-events: none;transition: transform 0.5s cubic-bezier(0.6,0,0.2,1)}#navigation > *{pointer-events: auto}:root #navigation:where(#navigation[data-8b-hidden]){transform: translateY(-120%)}#navigation :focus-visible{outline: 2px solid var(--color-5);outline-offset: 2px;box-shadow: var(--shadow-2)}#navigation .nav-logo{display: inline-flex;align-items: center;min-height: 48px;padding: 0 22px;border-radius: var(--radius-1);background: var(--color-5);color: var(--color-2);font-family: var(--font-1);font-size: 22px;font-weight: 800;letter-spacing: -0.04em;text-decoration: none}#navigation .nav-links ul{display: flex;gap: 6px}#navigation .nav-end{display: flex;align-items: center;gap: 8px}#navigation .nav-menu{display: none;background: var(--color-5);width: 48px;height: 48px}@media (max-width: 900px){#navigation .nav-menu{display: inline-grid}#navigation .nav-cta{min-height: 48px;padding-left: 20px}#navigation .nav-cta .m-btn__disc{width: 36px;height: 36px}#navigation .nav-cta::before{clip-path: circle(18px at calc(100% - 24px) 50%)}#navigation .nav-links{position: fixed;inset: 0;z-index: -1;display: grid;align-content: center;padding: 96px var(--space-1) 48px;background: var(--color-2);visibility: hidden;opacity: 0;transition: opacity 0.35s,visibility 0s linear 0.35s}#navigation .nav-links ul{flex-direction: column;align-items: flex-start;gap: 12px}#navigation .nav-links .m-link-2{min-height: 64px;padding: 0 28px;font-size: 26px}:root #navigation:where(:root:has(#navigation:popover-open) #navigation) .nav-links{visibility: visible;opacity: 1;transition: opacity 0.35s}:root #navigation:where(:root:has(#navigation:popover-open) #navigation){transform: none}}@media (max-width: 900px) and (hover: hover){#navigation .nav-cta:hover::before{clip-path: circle(150% at calc(100% - 24px) 50%)}}@media (max-width: 380px){#navigation .nav-logo{padding: 0 16px;font-size: 20px}#navigation .nav-cta{padding-left: 16px;gap: 10px}}}@layer base{#navigation:where([popover]){position: static;inset: auto;margin: 0;border: 0;padding: 0;width: auto;height: auto;max-width: none;max-height: none;overflow: visible;color: inherit;background-color: transparent}}@layer base{#navigation:where([popover]){display: flex}}</style>
+<style data-8b-part="section:opening">@layer sections{#opening{position: relative;background: var(--color-1)}#opening .op-track{position: absolute;inset: 0}#opening .op-stage{position: sticky;top: 0;height: 100svh;overflow: clip;background: var(--color-1)}#opening .op-window{position: absolute;inset: 0;overflow: hidden;background: var(--color-2)}#opening .op-zoom,#opening .op-intro,#opening .op-drift{position: absolute;inset: 0}#opening .op-drift{left: -8%;right: -8%}#opening .op-photo{width: 100%;height: 100%;object-fit: cover;object-position: 50% 18%}#opening .op-shade{position: absolute;inset: 0;pointer-events: none;background: linear-gradient(180deg,color-mix(in srgb,var(--color-2) 42%,transparent),transparent 42%),linear-gradient(0deg,color-mix(in srgb,var(--color-2) 72%,transparent),transparent 58%)}#opening .op-screen{position: relative;z-index: 1;min-height: 100svh}#opening .op-screen--2{display: grid;align-content: center;padding: 140px var(--space-1) 10vh;background: var(--color-1)}#opening .op-copy{max-width: 780px}#opening .op-statement{max-width: 14em}#opening .op-body{max-width: 34em;margin-top: 24px}#opening .op-copy .m-btn{margin-top: 30px}@keyframes op-settle{from{transform: scale(1.07)}}@keyframes op-rise{from{transform: translateY(24%)}}@keyframes op-lift{from{transform: translateY(28px)}}@keyframes op-drift{from{transform: translateX(-6%)}to{transform: translateX(6%)}}@keyframes op-pan{from{transform: translateY(-7%)}to{transform: translateY(7%)}}@media (max-width: 760px){#opening .op-photo{object-position: 46% 50%}#opening .op-screen--2{align-content: center;padding: 110px var(--space-1) 12vh}}#opening .op-screen--2{background: transparent}#opening .op-copy{max-width: 44%}#opening .op-window{inset: 120px var(--space-1) 7vh 52%;border-radius: var(--radius-2)}#opening .op-shade{opacity: .3}@media (max-width: 760px){#opening .op-window{inset: 80px var(--space-1) auto;height: 42svh}#opening .op-screen--2{align-content: start;padding-top: calc(108px + 42svh);padding-bottom: 4svh}#opening .op-copy{max-width: none}#opening .op-statement{font-size: 25px}#opening .op-body{margin-top: 14px;font-size: 15px}#opening .op-copy .m-btn{margin-top: 18px}}}</style>
+
+<style data-8b-part="section:footer">@layer sections{#footer{position: relative;overflow: clip;padding: clamp(72px,9vw,120px) var(--space-1) 28px;background: var(--color-2);color: var(--color-5)}#footer :focus-visible{outline-color: var(--color-5)}#footer .foot-top{display: grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);gap: 48px 64px;align-items: end}#footer .foot-form__label{display: block;max-width: 18em;margin-bottom: 22px;font-size: clamp(24px,2.4vw,32px)}#footer .foot-form__row{display: flex;gap: 10px;max-width: 560px}#footer .foot-form__row .m-btn{flex: none}#footer .foot-form__msg{min-height: 1.5em;margin-top: 12px}#footer .foot-links{display: flex;flex-wrap: wrap;justify-content: flex-end;gap: 10px 28px;font-family: var(--font-2);font-size: 17px}#footer .foot-word{margin-top: clamp(64px,9vw,120px);text-align: center;white-space: nowrap;font-size: min(30vw,calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.6)))}#footer .foot-legal{display: flex;flex-wrap: wrap;justify-content: space-between;gap: 8px 24px;margin-top: 28px;padding-top: 20px;border-top: 1px solid color-mix(in srgb,var(--color-5) 14%,transparent)}@media (max-width: 760px){#footer .foot-top{grid-template-columns: minmax(0,1fr)}#footer .foot-form__row{flex-direction: column}#footer .foot-form__row .m-btn{align-self: flex-start}#footer .foot-links{justify-content: flex-start}}}</style>
+<style data-8b-part="section:kit">@layer sections{#kit{padding: var(--space-2) var(--space-1)}#kit .kit-grid{display: grid;grid-template-columns: minmax(0,0.85fr) minmax(0,1.15fr);gap: 48px 5vw;align-items: start}#kit .kit-head{position: sticky;top: 18vh;display: grid;justify-items: start;gap: 24px}#kit .kit-intro{max-width: 30em}#kit .kit-cards{display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 20px}#kit .kit-card{position: relative;display: grid;grid-template-rows: auto 1fr;padding: 10px}#kit .kit-card__media{aspect-ratio: 5 / 4;border-radius: var(--radius-3);overflow: hidden}#kit .kit-card__media img{width: 100%;height: 100%;object-fit: cover}#kit .kit-card__body{display: grid;align-content: start;gap: 8px;padding: 18px 70px 14px 12px}#kit .kit-card__price{margin-top: 6px;color: var(--color-3)}#kit .kit-card__go{position: absolute;right: 18px;bottom: 18px}#kit .kit-index{display: none}@media (max-width: 760px){#kit .kit-grid{grid-template-columns: minmax(0,1fr)}#kit .kit-head{position: static}#kit .kit-cards{grid-template-columns: minmax(0,1fr);gap: 16px}}}</style>
+<style data-8b-part="section:packs">@layer sections{#packs{overflow: clip;padding: var(--space-2) var(--space-1);background: var(--color-2);color: var(--color-5)}#packs :focus-visible{outline-color: var(--color-5)}#packs .packs-head{display: grid;grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);gap: 24px 6vw;align-items: end;margin-bottom: clamp(48px,6vw,80px)}#packs .packs-head h2{max-width: 12em}#packs .packs-intro{max-width: 30em}#packs .packs-nights{display: flex;flex-wrap: wrap;align-items: center;gap: 8px;grid-column: 2;margin: 0;padding: 0;border: 0}#packs .packs-nights legend{float: left;margin-right: 10px;padding: 0;color: var(--color-7)}#packs .packs-nights__option{display: inline-flex;align-items: center;gap: 10px;min-height: 44px;padding: 0 20px 0 16px;border-radius: var(--radius-1);border: 1px solid color-mix(in srgb,var(--color-5) 28%,transparent);font-family: var(--font-2);font-size: 15px;font-weight: 500;cursor: pointer;transition: background-color 0.3s,color 0.3s}#packs .packs-nights__option input{flex: none;width: 12px;height: 12px;margin: 0;border: 2px solid currentColor;border-radius: 50%;background: transparent;-webkit-appearance: none;appearance: none;cursor: pointer}#packs .packs-nights__option input:checked{background: currentColor}#packs .packs-nights__option:has(input:checked){background: var(--color-5);color: var(--color-2);border-color: var(--color-5)}#packs .packs-nights__option input:focus-visible{outline: 2px solid currentColor;outline-offset: 4px}#packs .packs-grid{position: relative;display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 20px}#packs .pack{display: grid;grid-template-columns: minmax(0,0.95fr) minmax(0,1fr);gap: 22px;padding: 10px}#packs .pack__media{min-height: 280px;border-radius: var(--radius-3);overflow: hidden}#packs .pack__media img{width: 100%;height: 100%;object-fit: cover}#packs .pack__body{display: grid;grid-template-rows: auto 1fr auto;gap: 16px;padding: 14px 8px 6px 0}#packs .pack__items{display: flex;flex-wrap: wrap;align-content: start;gap: 6px}#packs .pack__foot{display: flex;align-items: center;justify-content: space-between;gap: 12px}#packs .pack__price{font-size: clamp(22px,2vw,30px);letter-spacing: -0.03em}@media (max-width: 1100px){#packs .packs-grid{grid-template-columns: minmax(0,1fr);max-width: 760px;margin-inline: auto}}@media (max-width: 760px){#packs .packs-head{grid-template-columns: minmax(0,1fr)}#packs .packs-nights{grid-column: 1}#packs .pack{grid-template-columns: minmax(0,1fr);gap: 14px}#packs .pack__media{min-height: 0;aspect-ratio: 16 / 10}#packs .pack__body{padding: 4px 8px 6px}}}</style>
+<style data-8b-part="section:how">@layer sections{#how{padding: var(--space-2) var(--space-1)}#how .how-head{display: grid;grid-template-columns: minmax(0,0.8fr) minmax(0,1.2fr);gap: 28px 6vw;align-items: start;margin-bottom: clamp(56px,7vw,96px)}#how .how-intro{max-width: 17em}#how .how-step{display: grid;grid-template-columns: 72px minmax(0,1fr) minmax(0,0.85fr);gap: 16px 4vw;align-items: baseline;padding: 30px 0 34px;border-top: 1px solid color-mix(in srgb,var(--color-2) 16%,transparent)}#how .how-step:last-child{border-bottom: 1px solid color-mix(in srgb,var(--color-2) 16%,transparent)}#how .how-step__num{color: var(--color-3)}#how .how-step__title{font-size: clamp(34px,4.4vw,64px)}#how .how-step__text{max-width: 30em;font-size: 17px}@media (max-width: 760px){#how .how-head{grid-template-columns: minmax(0,1fr)}#how .how-step{grid-template-columns: 44px minmax(0,1fr);padding: 24px 0 26px}#how .how-step__text{grid-column: 2}}}</style>
+<style data-8b-part="section:fitting">@layer sections{#fitting{padding: var(--space-2) var(--space-1)}#fitting .fit-grid{display: grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap: 48px 6vw;align-items: start}#fitting .fit-frame{display: grid;grid-template-columns: repeat(3,minmax(0,1fr));gap: 12px}#fitting .fit-photo{aspect-ratio: 3 / 4;border-radius: var(--radius-3);overflow: hidden;background: var(--color-8)}#fitting .fit-photo img{width: 100%;height: 100%;object-fit: cover}#fitting .fit-head{display: grid;justify-items: start;gap: 22px;margin-bottom: 56px}#fitting .fit-intro{max-width: 30em}#fitting .fit-stories{display: grid;gap: 36px}#fitting .fit-story{display: grid;gap: 14px;max-width: 30em;padding-top: 24px;border-top: 1px solid color-mix(in srgb,var(--color-2) 16%,transparent)}#fitting .fit-story h3{font-size: clamp(28px,2.6vw,38px)}@media (max-width: 760px){#fitting .fit-grid{grid-template-columns: minmax(0,1fr)}#fitting .fit-frame{gap: 8px}}}</style>
+<style data-8b-part="section:care">@layer sections{#care{overflow: clip;background: var(--color-4)}#care .care-pin{padding: var(--space-2) var(--space-1)}#care .care-head{display: grid;grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);gap: 20px 6vw;align-items: end;margin-bottom: 48px}#care .care-head h2{max-width: 12em}#care .care-intro{max-width: 30em}#care .care-track{display: grid;grid-template-columns: repeat(3,minmax(0,1fr));gap: 18px}#care .care-panel{position: relative;display: flex;flex-direction: column;gap: 12px;padding: 26px 26px 26px;box-shadow: none}#care .care-panel h3{max-width: 9em;padding-right: 40px;font-size: clamp(26px,2.3vw,32px)}#care .care-tick{position: absolute;top: 22px;right: 22px;display: grid;place-items: center;width: 46px;height: 46px;border-radius: 50%;background: var(--color-3);color: var(--color-5)}#care .care-tick svg{fill: none;stroke: currentColor;stroke-width: 2.4;stroke-linecap: round;stroke-linejoin: round}#care .care-step{color: var(--color-3)}#care .care-photo{margin-top: auto;aspect-ratio: 16 / 9;border-radius: var(--radius-3);overflow: hidden}#care .care-photo img{width: 100%;height: 100%;object-fit: cover}@media (max-width: 900px){#care .care-head{grid-template-columns: minmax(0,1fr)}#care .care-track{grid-template-columns: minmax(0,1fr)}}}</style>
+<style data-8b-part="section:routes">@layer sections{#routes{display: grid;grid-template-columns: minmax(0,0.85fr) minmax(0,1.15fr);gap: 48px 5vw;align-items: center;padding: var(--space-2) var(--space-1)}#routes .routes-photo{aspect-ratio: 4 / 5;border-radius: var(--radius-2);overflow: hidden;background: var(--color-8)}#routes .routes-photo img{width: 100%;height: 100%;object-fit: cover}#routes .routes-copy{display: grid;gap: 22px}#routes .routes-intro{max-width: 32em}#routes .routes-table{width: 100%;margin-top: 14px;border-collapse: collapse;font-family: var(--font-2)}#routes .routes-table thead th{padding: 0 14px 12px 0;text-align: left;font-size: 14px;font-weight: 500;color: var(--color-6)}#routes .routes-table tbody th,#routes .routes-table td{padding: 18px 14px 18px 0;border-top: 1px solid color-mix(in srgb,var(--color-2) 16%,transparent);text-align: left;vertical-align: middle}#routes .routes-table tbody th{font-size: 22px}#routes .routes-table td{font-size: 16px;white-space: nowrap}@media (max-width: 900px){#routes{grid-template-columns: minmax(0,1fr)}#routes .routes-photo{aspect-ratio: 16 / 10}}@media (max-width: 600px){#routes .routes-table,#routes .routes-table thead,#routes .routes-table tbody{display: block}#routes .routes-table tr{display: grid;grid-template-columns: repeat(4,minmax(0,1fr));column-gap: 8px;align-items: center}#routes .routes-table thead th:first-child{display: none}#routes .routes-table thead th{padding: 0 0 8px;font-size: 13px}#routes .routes-table tbody tr{padding: 16px 0;border-top: 1px solid color-mix(in srgb,var(--color-2) 16%,transparent)}#routes .routes-table tbody th{grid-column: 1 / -1;padding: 0 0 8px;border: 0;font-size: 20px}#routes .routes-table td{padding: 0;border: 0;font-size: 14px}#routes .routes-table .m-badge{padding: 4px 8px;font-size: 12px}}}</style>
+<style data-8b-part="section:trips">@layer sections{#trips{overflow: clip;padding-top: var(--space-2)}#trips .trips-head{display: grid;grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);gap: 20px 6vw;align-items: end;margin-bottom: 44px;padding: 0 var(--space-1)}#trips .trips-intro{max-width: 28em}#trips .trips-stage{padding: 0 var(--space-1) var(--space-2)}#trips .trips-grid{position: relative;display: grid;grid-template-columns: repeat(3,minmax(0,1fr));grid-auto-rows: minmax(250px,30vh);gap: 14px}#trips .trips-cell{border-radius: var(--radius-2);overflow: hidden;background: var(--color-8)}#trips .trips-cell img{width: 100%;height: 100%;object-fit: cover}#trips .trips-cell--quote{display: grid;padding: 26px 28px;background: var(--color-5)}#trips .trips-cell--quote blockquote{display: grid;align-content: space-between;gap: 16px;margin: 0}#trips .trips-quote{font-size: clamp(19px,1.6vw,23px);line-height: 1.22}@media (max-width: 760px){#trips .trips-head{grid-template-columns: minmax(0,1fr)}#trips .trips-grid{grid-template-columns: repeat(2,minmax(0,1fr));grid-auto-rows: auto;grid-auto-flow: dense;gap: 10px}#trips .trips-cell{aspect-ratio: 1;border-radius: var(--radius-3)}#trips .trips-cell--centre,#trips .trips-cell:last-child{grid-column: span 2;aspect-ratio: 16 / 10}#trips .trips-cell--centre{order: -1}#trips .trips-cell--quote{grid-column: span 2;aspect-ratio: auto;padding: 22px}}}@layer sections{#trips .trips-stage-room{display: contents}}</style>
+<style data-8b-part="section:faq">@layer sections{#faq{display: grid;grid-template-columns: minmax(0,0.9fr) minmax(0,1.1fr);gap: 48px 5vw;align-items: start;padding: var(--space-2) var(--space-1)}#faq .faq-side{position: sticky;top: 14vh;display: grid;gap: 34px}#faq .faq-side h2{max-width: 10em}#faq .faq-photo{aspect-ratio: 3 / 2;border-radius: var(--radius-2);overflow: hidden;background: var(--color-8)}#faq .faq-photo img{width: 100%;height: 100%;object-fit: cover}#faq .faq-list{display: grid;gap: 12px}#faq .faq-item{padding: 0 24px;border-radius: 22px;box-shadow: none}#faq .faq-item summary{display: flex;align-items: center;justify-content: space-between;gap: 20px;min-height: 78px;padding: 12px 0;list-style: none;cursor: pointer;font-size: 21px}#faq .faq-item summary::-webkit-details-marker{display: none}#faq .faq-item summary::after{content: "";flex: none;width: 36px;height: 36px;border-radius: 50%;background: linear-gradient(var(--color-2),var(--color-2)) center / 12px 2px no-repeat,linear-gradient(var(--color-2),var(--color-2)) center / 2px 12px no-repeat,var(--color-8);transition: transform 0.4s cubic-bezier(0.7,0,0.2,1),background-color 0.3s}#faq .faq-item[open] summary::after{transform: rotate(45deg)}#faq .faq-item summary:focus-visible{outline-offset: 6px;border-radius: 8px}#faq .faq-item p{max-width: 34em;padding-bottom: 24px}@media (max-width: 860px){#faq{grid-template-columns: minmax(0,1fr)}#faq .faq-side{position: static}#faq .faq-item{padding: 0 18px}#faq .faq-item summary{min-height: 68px;font-size: 19px}}}</style>
+<style data-8b-part="section:visit">@layer sections{#visit{position: relative;display: grid;align-items: center;justify-items: end;min-height: 100svh;padding: 12vh var(--space-1);overflow: clip}#visit .visit-frame{position: absolute;inset: 0;overflow: hidden;background: var(--color-2)}#visit .visit-zoom{position: absolute;inset: 0}#visit .visit-zoom img{width: 100%;height: 100%;object-fit: cover}#visit .visit-card{position: relative;z-index: 1;display: grid;gap: 26px;width: min(540px,100%);padding: clamp(28px,3.4vw,46px)}#visit .visit-details{display: grid;gap: 14px}#visit .visit-details > div{display: grid;grid-template-columns: 76px minmax(0,1fr);gap: 12px;padding-top: 14px;border-top: 1px solid color-mix(in srgb,var(--color-2) 14%,transparent)}#visit .visit-details dt{padding-top: 2px;color: var(--color-6)}#visit .visit-actions{display: flex;flex-wrap: wrap;align-items: center;gap: 14px 26px}#visit .visit-map{font-weight: 600}@media (max-width: 760px){#visit{align-items: end;justify-items: stretch;padding: 46svh var(--space-1) 24px}#visit .visit-details > div{grid-template-columns: 64px minmax(0,1fr)}#visit .visit-zoom{bottom: 38%}#visit .visit-zoom img{object-position: 18% 50%}}}</style>
+<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{@keyframes motion-rise{from{translate: 0 108%}}@keyframes motion-window{from{clip-path: inset(44% 10% 44% 10% round 999px)}to{clip-path: inset(0% 0% 0% 0% round 28px)}}@keyframes motion-fill-w-color{0%{color: var(--color-6)}100%{color: var(--color-2)}}[data-8b-motion~="rise"].is-in .line__in{animation: motion-rise 0.95s cubic-bezier(0.25,1,0.5,1) calc(var(--i) * 0.09s) backwards}[data-8b-motion~="window"].is-in{animation: motion-window 1.15s cubic-bezier(0.76,0,0.24,1) backwards}[data-8b-motion~="fill"]{view-timeline: --motion-fill block;view-timeline-inset: 0}[data-8b-motion~="fill"] .w{animation-name: motion-fill-w-color;animation-timeline: --motion-fill;animation-range: cover calc(4.2945% * var(--i) + 12vh - 2.7485vh * var(--i)) cover calc(31.2883% + 4.2945% * var(--i) - 8.0245vh - 2.7485vh * var(--i));animation-timing-function: linear;animation-fill-mode: both;display: inline-block}}}</style>
+<style data-8b-part="scene:kit-index" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@property --kit-a{syntax: '<length>';inherits: false;initial-value: 0px}@property --kit-b{syntax: '<length>';inherits: false;initial-value: 0px}@property --kit-p{syntax: '<number>';inherits: true;initial-value: 0}@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{@keyframes kit-index-a{from{--kit-a: 0px}to{--kit-a: 40000px}}@keyframes kit-index-b{from{--kit-b: 40000px}to{--kit-b: 0px}}@keyframes kit-kit-tents-scale{0%{scale: 0.84;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1)}36%{scale: 1}64%{scale: 1;animation-timing-function: cubic-bezier(0.3333,0,0.6667,0)}100%{scale: 0.84}}@keyframes kit-kit-tents-rotate{0%{rotate: var(--kit-kit-tents-rotate-from,-2.5deg);animation-timing-function: cubic-bezier(0.3333,1,0.6667,1)}36%{rotate: 0deg}64%{rotate: 0deg;animation-timing-function: cubic-bezier(0.3333,0,0.6667,0)}100%{rotate: var(--kit-kit-tents-rotate-to,2.5deg)}}@keyframes kit-kit-tents-opacity{0%{opacity: 0.5;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1)}36%{opacity: 1}64%{opacity: 1;animation-timing-function: cubic-bezier(0.3333,0,0.6667,0)}100%{opacity: 0.5}}#kit .kit-grid{grid-template-columns: minmax(0,1fr) minmax(0,400px) minmax(0,0.62fr);timeline-scope: --kit-first,--kit-last}#kit .kit-cards{grid-template-columns: minmax(0,1fr);gap: 28px;padding: 4vh 0 12vh}#kit .kit-index{display: block;position: sticky;top: 36vh;grid-column: 3;grid-row: 1;align-self: start;animation-name: kit-index-a,kit-index-b;animation-timeline: --kit-first,--kit-last;animation-range: cover 50% cover calc(50% + 40000px),cover calc(50% - 40000px) cover 50%;animation-timing-function: linear;animation-fill-mode: both;--kit-p: calc(var(--kit-a) / (var(--kit-a) + var(--kit-b) + 0.001px))}#kit .kit-index__list{position: relative;display: grid}#kit .kit-index__list > li:first-child{anchor-name: --kit-index-first}#kit .kit-index__list > li:last-child{anchor-name: --kit-index-last}#kit .kit-index__list > li:only-child{anchor-name: --kit-index-first,--kit-index-last}#kit .kit-index__link{--kit-on: max(0,1 - abs(round(var(--kit-p) * (var(--n) - 1)) - var(--i)));position: relative;z-index: 1;display: flex;align-items: center;min-height: 52px;padding: 0 22px;border-radius: var(--radius-1);color: color-mix(in srgb,var(--color-5) calc(var(--kit-on) * 100%),var(--color-6));font-family: var(--font-1);font-size: 22px;font-weight: 400;letter-spacing: -0.02em;text-decoration: none;transition: color 0.3s}#kit .kit-index__marker{position: absolute;z-index: 0;top: calc(anchor(--kit-index-first top) + var(--kit-p) * (anchor(--kit-index-last top) - anchor(--kit-index-first top)));left: anchor(--kit-index-first left);width: anchor-size(--kit-index-first width);height: anchor-size(--kit-index-first height);border-radius: var(--radius-1);background: var(--color-3);pointer-events: none}@media (hover: hover){#kit .kit-index__link:hover{color: color-mix(in srgb,var(--color-5) calc(var(--kit-on) * 100%),var(--color-2))}}@media (max-width: 760px){#kit .kit-grid{grid-template-columns: minmax(0,1fr)}#kit .kit-cards{grid-row: 2;grid-column: 1;padding: 0 0 88px;gap: 18px}#kit .kit-index{position: sticky;top: auto;bottom: 14px;z-index: 5;grid-row: 2;grid-column: 1;align-self: end;padding: 5px;border-radius: var(--radius-1);background: var(--color-5);box-shadow: var(--shadow-1)}#kit .kit-index__list{grid-auto-flow: column;grid-auto-columns: minmax(0,1fr)}#kit .kit-index__link{justify-content: center;min-height: 42px;padding: 0 4px;font-family: var(--font-2);font-size: 13px;font-weight: 500;letter-spacing: 0}#kit .kit-index__marker{top: anchor(--kit-index-first top);left: calc(anchor(--kit-index-first left) + var(--kit-p) * (anchor(--kit-index-last left) - anchor(--kit-index-first left)))}}#kit .kit-cards > li{view-timeline: --kit-item block;view-timeline-inset: 0;animation-name: kit-kit-tents-scale,kit-kit-tents-rotate,kit-kit-tents-opacity;animation-timeline: --kit-item;animation-range: cover 0% cover 100%;animation-timing-function: linear;animation-fill-mode: both;transform: none}#kit .kit-cards > li:first-child{view-timeline: --kit-item block,--kit-first block}#kit .kit-cards > li:last-child{view-timeline: --kit-item block,--kit-last block}#kit .kit-cards > li:only-child{view-timeline: --kit-item block,--kit-first block,--kit-last block}}}</style>
+<style data-8b-part="scene:packs-deal" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@property --packs-p{syntax: '<number>';inherits: false;initial-value: 0}@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{#packs .pack{position: relative;will-change: transform}#packs .pack{z-index: calc(var(--n) - var(--i))}}@layer scenes{html{--ease-power2-inout: linear(0,0.001 6.3%,0.0052 10.9%,0.0135 15%,0.0266 18.8%,0.0456 22.5%,0.0703 26%,0.1006 29.3%,0.1373 32.5%,0.1745 35.2%,0.216 37.8%,0.2638 40.4%,0.3158 42.9%,0.3645 45%,0.4153 47%,0.462 48.7%,0.5521 51.8%,0.6132 54.1%,0.6753 56.7%,0.7303 59.3%,0.7822 62.1%,0.8285 65%,0.8689 68%,0.9034 71.1%,0.9289 73.9%,0.9507 76.9%,0.968 80%,0.9814 83.3%,0.9906 86.7%,0.9965 90.4%,0.9993 94.5%,1)}#packs .packs-grid > li{animation-fill-mode: both;transform: none}@keyframes packs-deal{0%{--packs-p: 0}100%{--packs-p: 1}}@keyframes packs-li-pack-translate-m{0%{translate: -70% 0px}100%{translate: 0px 0px}}@keyframes packs-li-pack-rotate-d{0%{rotate: var(--packs-li-pack-rotate-from,-9deg)}100%{rotate: 0deg}}@keyframes packs-li-pack-rotate-m{0%{rotate: -9deg}100%{rotate: 0deg}}@keyframes packs-li-pack-scale{0%{scale: 0.9}100%{scale: 1}}@keyframes packs-li-pack-translate-2{0%{translate: 70% 0px}100%{translate: 0px 0px}}@keyframes packs-li-pack-rotate-2{0%{rotate: 9deg}100%{rotate: 0deg}}@media (min-width: 761px){#packs .packs-grid{view-timeline: --packs-t1 block;view-timeline-inset: 0}#packs .packs-grid > li{translate: calc((1 - var(--packs-p)) * (var(--packs-grid-x,0px) + var(--packs-grid-w,0px) / 2 - var(--pack-x,0px) - var(--pack-w,0px) / 2)) calc((1 - var(--packs-p)) * (var(--packs-grid-y,0px) + var(--packs-grid-h,0px) / 2 - var(--pack-y,0px) - var(--pack-h,0px) / 2));animation-name: packs-deal,packs-li-pack-rotate-d,packs-li-pack-scale;animation-timeline: --packs-t1;animation-range: cover calc(18vh - 3.6vh * var(--i) + 7.5% * var(--i)) cover calc(27.5% + 7.5% * var(--i) + 4.8vh - 3.6vh * var(--i));animation-timing-function: var(--ease-power2-inout)}}@media (max-width: 760px){#packs .packs-grid > li{view-timeline: --packs-item block;view-timeline-inset: 0;animation-timeline: --packs-item;animation-range: cover 4vh cover 42vh;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1)}#packs .packs-grid > li:nth-of-type(2n+1){animation-name: packs-li-pack-translate-m,packs-li-pack-rotate-m}#packs .packs-grid > li:nth-of-type(2n+2){animation-name: packs-li-pack-translate-2,packs-li-pack-rotate-2}}}}</style>
+<style data-8b-part="scene:fitting-swap" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{#fitting .fit-frame{position: sticky;top: 12vh;display: block;height: 76vh;border-radius: var(--radius-2);overflow: hidden}#fitting .fit-photo{position: absolute;inset: 0;aspect-ratio: auto;border-radius: 0}#fitting .fit-stories{gap: 0;padding-bottom: 14vh}#fitting .fit-story{min-height: 60vh;align-content: center;border-top: 0;padding-top: 0}@media (prefers-reduced-motion: no-preference) and (max-width: 760px){#fitting .fit-copy{display: contents}#fitting .fit-head{grid-row: 1;grid-column: 1;margin-bottom: 8px}#fitting .fit-frame{grid-row: 2 / 4;grid-column: 1;align-self: start;top: 10px;z-index: 2;height: 44svh;border-radius: var(--radius-3)}#fitting .fit-stories{grid-row: 3;grid-column: 1;padding: calc(44svh + 32px) 0 6svh}#fitting .fit-story{min-height: 56svh;align-content: start;padding-top: 6svh}}}@layer scenes{html{--ease-power2-inout: linear(0,0.001 6.3%,0.0052 10.9%,0.0135 15%,0.0266 18.8%,0.0456 22.5%,0.0703 26%,0.1006 29.3%,0.1373 32.5%,0.1745 35.2%,0.216 37.8%,0.2638 40.4%,0.3158 42.9%,0.3645 45%,0.4153 47%,0.462 48.7%,0.5521 51.8%,0.6132 54.1%,0.6753 56.7%,0.7303 59.3%,0.7822 62.1%,0.8285 65%,0.8689 68%,0.9034 71.1%,0.9289 73.9%,0.9507 76.9%,0.968 80%,0.9814 83.3%,0.9906 86.7%,0.9965 90.4%,0.9993 94.5%,1)}#fitting{timeline-scope: --fitting-t1,--fitting-t2}#fitting .fit-stories > li:nth-of-type(2){view-timeline: --fitting-t1 block;view-timeline-inset: 0}#fitting .fit-stories > li:nth-of-type(3){view-timeline: --fitting-t2 block;view-timeline-inset: 0}#fitting .fit-frame > figure:nth-of-type(-n+3),#fitting .fit-frame > figure:is(:nth-of-type(2),:nth-of-type(3)) > img{animation-range: cover 15vh cover 55vh}#fitting .fit-frame > figure:nth-of-type(2){animation-name: fitting-figure-fit-photo-clippath,fitting-figure-fit-photo-scale;animation-timeline: --fitting-t1,--fitting-t2;animation-timing-function: var(--ease-power2-inout),cubic-bezier(0.3333,0,0.6667,0.3333);animation-fill-mode: backwards,both;transform: none}#fitting .fit-frame > figure:nth-of-type(2) > img{animation-name: fitting-figure-fit-photo-img-scale;animation-timeline: --fitting-t1;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1);animation-fill-mode: both;transform: none}#fitting .fit-frame > figure:nth-of-type(1){animation-name: fitting-figure-fit-photo-scale;animation-timeline: --fitting-t1;animation-timing-function: cubic-bezier(0.3333,0,0.6667,0.3333);animation-fill-mode: both;transform: none}#fitting .fit-frame > figure:nth-of-type(3){animation-name: fitting-figure-fit-photo-clippath;animation-timeline: --fitting-t2;animation-timing-function: var(--ease-power2-inout);animation-fill-mode: backwards}#fitting .fit-frame > figure:nth-of-type(3) > img{animation-name: fitting-figure-fit-photo-img-scale;animation-timeline: --fitting-t2;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1);animation-fill-mode: both;transform: none}@keyframes fitting-figure-fit-photo-clippath{0%{clip-path: inset(100% 0% 0%)}100%{clip-path: inset(0%)}}@keyframes fitting-figure-fit-photo-img-scale{0%{scale: 1.16}100%{scale: 1}}@keyframes fitting-figure-fit-photo-scale{0%{scale: 1}100%{scale: 1.08}}}}</style>
+<style data-8b-part="scene:care-track" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@property --care-p{syntax: '<number>';inherits: true;initial-value: 0}@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{@keyframes care-run{from{--care-p: 0}to{--care-p: 1}}#care{container-type: inline-size;view-timeline: --care-run block;animation-name: care-run;animation-timeline: --care-run;animation-range: cover 100vh cover calc(100vh + 1.1 * max(1px,var(--care-track-w,0px) - var(--care-pin-cw,0px) + 2 * var(--space-1)));animation-timing-function: linear;animation-fill-mode: both}#care::after{content: "";display: block;height: calc(1.1 * max(0px,var(--care-track-w,0px) - (100cqw - 2 * var(--space-1))))}#care .care-pin{position: sticky;top: 0;display: flex;flex-direction: column;justify-content: center;min-height: 100vh;padding-block: 10vh 6vh;container-type: inline-size}#care .care-head{margin-bottom: 36px}#care .care-track{display: flex;gap: 20px;width: max-content;translate: calc(var(--care-p) * min(0px,100cqw - 100%)) 0}#care .care-panel{flex: none;width: min(400px,78vw)}#care .care-photo{margin-top: 8px}#care .care-tick{--care-left: calc(var(--space-1) + var(--i) * (min(400px,78vw) + 20px) - var(--care-p) * max(0px,var(--care-track-w,0px) - 100cqw));--care-q: clamp(0,(96vw - var(--care-left)) / 26vw,1);--care-e: calc(1 - (1 - var(--care-q)) * (1 - var(--care-q)));scale: calc(0.42 + 0.58 * var(--care-e));background-color: color-mix(in srgb,var(--color-3) calc(var(--care-e) * 100%),var(--color-8))}@media (max-width: 760px){#care .care-pin{padding-block: 9vh 4vh}#care .care-head{gap: 12px;margin-bottom: 22px}#care .care-panel{padding: 22px;gap: 8px}#care .care-photo{aspect-ratio: 2 / 1}}}}</style>
+<style data-8b-part="scene:trips-zoom" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@property --trips-p{syntax: '<number>';inherits: false;initial-value: 0}@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{@keyframes trips-zoom{from{--trips-p: 0}to{--trips-p: 1}}html{--ease-power2-inout: linear(0,0.001 6.3%,0.0052 10.9%,0.0135 15%,0.0266 18.8%,0.0456 22.5%,0.0703 26%,0.1006 29.3%,0.1373 32.5%,0.1745 35.2%,0.216 37.8%,0.2638 40.4%,0.3158 42.9%,0.3645 45%,0.4153 47%,0.462 48.7%,0.5521 51.8%,0.6132 54.1%,0.6753 56.7%,0.7303 59.3%,0.7822 62.1%,0.8285 65%,0.8689 68%,0.9034 71.1%,0.9289 73.9%,0.9507 76.9%,0.968 80%,0.9814 83.3%,0.9906 86.7%,0.9965 90.4%,0.9993 94.5%,1)}@media (min-width: 761px){#trips .trips-stage-room{display: block;view-timeline: --trips-t1 block;view-timeline-inset: 0}#trips .trips-stage-room > .trips-stage-room-space{display: block;height: 110vh}#trips .trips-stage{position: sticky;top: 0;height: 100vh;padding: 3vh var(--space-1);overflow: clip;container-type: size}#trips .trips-grid{--trips-from: calc(1.04 * max((100cqw + 2 * var(--space-1)) / ((100cqw - 28px) / 3),100vh / ((100cqh - 28px) / 3)));height: 100%;grid-template-rows: repeat(3,minmax(0,1fr));grid-auto-rows: auto;will-change: transform;animation-name: trips-zoom;animation-timeline: --trips-t1;animation-range: cover 100vh cover 193.5vh;animation-timing-function: var(--ease-power2-inout);animation-fill-mode: both;scale: calc(var(--trips-from) + (1 - var(--trips-from)) * var(--trips-p));transform-origin: 50% 50%}}@media (max-width: 760px){#trips .trips-grid{view-timeline: --trips-grid block;view-timeline-inset: 0;animation-name: trips-zoom;animation-timeline: --trips-grid;animation-range: cover 8vh cover 80vh;animation-timing-function: cubic-bezier(0.3333,1,0.6667,1);animation-fill-mode: both;scale: calc(1.4 - 0.4 * var(--trips-p));transform-origin: 50% 0%}}}}</style>
+<style data-8b-part="scene:visit-open" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@supports (animation-timeline: view()) and (order: sibling-index()){@layer scenes{html{--ease-power2-inout: linear(0,0.001 6.3%,0.0052 10.9%,0.0135 15%,0.0266 18.8%,0.0456 22.5%,0.0703 26%,0.1006 29.3%,0.1373 32.5%,0.1745 35.2%,0.216 37.8%,0.2638 40.4%,0.3158 42.9%,0.3645 45%,0.4153 47%,0.462 48.7%,0.5521 51.8%,0.6132 54.1%,0.6753 56.7%,0.7303 59.3%,0.7822 62.1%,0.8285 65%,0.8689 68%,0.9034 71.1%,0.9289 73.9%,0.9507 76.9%,0.968 80%,0.9814 83.3%,0.9906 86.7%,0.9965 90.4%,0.9993 94.5%,1)}#visit{view-timeline: --visit-t1 block;view-timeline-inset: 0}#visit .visit-frame{animation-timeline: --visit-t1;animation-range: cover 15vh cover 100vh;animation-timing-function: var(--ease-power2-inout);animation-fill-mode: backwards}#visit .visit-zoom{animation-name: visit-div-visit-zoom-scale;animation-timeline: --visit-t1;animation-range: cover 15vh cover 100vh;animation-timing-function: cubic-bezier(0.3333,0.6667,0.6667,1);animation-fill-mode: both;transform: none}@keyframes visit-div-visit-frame-clippath-d{0%{clip-path: inset(18% 46% 18% 5% round 28px)}100%{clip-path: inset(0%)}}@keyframes visit-div-visit-frame-clippath-m{0%{clip-path: inset(9% 16% 64% round 999px)}100%{clip-path: inset(0%)}}@keyframes visit-div-visit-zoom-scale{0%{scale: 1.25}100%{scale: 1}}@media (min-width: 761px){#visit .visit-frame{animation-name: visit-div-visit-frame-clippath-d}}@media (max-width: 760px){#visit .visit-frame{animation-name: visit-div-visit-frame-clippath-m}}}}</style>
+<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">@supports (animation-timeline: view()) and (order: sibling-index()){@layer sections{#opening .op-intro{animation: op-settle 1.1s cubic-bezier(0.2,0.7,0.2,1) backwards}#opening .op-drift{animation: op-drift 16s ease-in-out infinite alternate}}@layer scenes{@keyframes opening-window{from{clip-path: inset(44% 10% 44% 10% round 999px)}to{clip-path: inset(0 0 0 0 round 28px)}}#opening .op-window{animation: opening-window 1.15s cubic-bezier(0.65,0,0.35,1) backwards}#opening .op-copy > *{animation: op-lift 0.8s cubic-bezier(0.2,0.7,0.2,1) 0.15s backwards}#opening .op-copy > :nth-child(2){animation-delay: 0.25s}#opening .op-copy > :nth-child(3){animation-delay: 0.35s}}}</style>
+<style data-8b-part="case-study-modal">.nav-resume{white-space:nowrap}@media (max-width:480px){#navigation .nav-resume{display:none}}#kit .kit-card,#packs .pack{cursor:pointer}.cs-cue{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-family:var(--font-2);font-size:12px;font-weight:600;color:var(--color-6);letter-spacing:0.01em;transition:color .25s ease}#kit .kit-card:hover .cs-cue{color:var(--color-3)}#packs .cs-cue{color:#9eb0ff}#packs .pack:hover .cs-cue{color:#fff}.foot-form__actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:10px}.copy-email-btn{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border-radius:var(--radius-1);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:var(--color-5);font-family:var(--font-2);font-size:13px;font-weight:500;cursor:pointer;transition:background .25s ease,border-color .25s ease,transform .2s ease}.copy-email-btn:hover{background:rgba(43,59,255,.28);border-color:rgba(140,158,255,.55)}.copy-email-btn:active{transform:scale(.96)}.cs-dialog{position:fixed;inset:0;width:min(760px,calc(100vw - 32px));max-height:calc(100svh - 48px);margin:auto;padding:0;border:1px solid rgba(255,255,255,.78);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.96) 0%,rgba(241,246,252,.94) 100%);-webkit-backdrop-filter:saturate(190%) blur(26px);backdrop-filter:saturate(190%) blur(26px);color:var(--color-2);box-shadow:0 32px 80px rgba(6,19,46,.32),inset 0 1px 0 rgba(255,255,255,1);overflow:hidden;opacity:0;transform:translateY(14px) scale(.98);transition:opacity .28s cubic-bezier(.22,1,.36,1),transform .34s cubic-bezier(.22,1,.36,1)}.cs-dialog[open]{opacity:1;transform:translateY(0) scale(1)}.cs-dialog::backdrop{background:rgba(6,19,46,.52);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.cs-dialog__scroll{max-height:calc(100svh - 48px);overflow-y:auto;padding:28px}.cs-dialog__top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.cs-dialog__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}.cs-dialog__title{font-family:var(--font-1);font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-.03em;line-height:1.05}.cs-dialog__sub{margin-top:6px;font-family:var(--font-2);font-size:15px;color:var(--color-6)}.cs-dialog__close{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(6,19,46,.1);background:rgba(255,255,255,.85);color:var(--color-2);cursor:pointer;transition:background .25s ease,transform .2s ease}.cs-dialog__close:hover{background:var(--color-3);color:#fff}.cs-dialog__close:active{transform:scale(.92)}.cs-dialog__media{margin-top:20px;border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:var(--color-8);border:1px solid rgba(6,19,46,.08)}.cs-dialog__media img{width:100%;height:100%;object-fit:cover}.cs-dialog__desc{margin-top:20px;font-family:var(--font-2);font-size:16px;line-height:1.6;color:var(--color-2)}.cs-dialog__h{margin-top:22px;margin-bottom:10px;font-family:var(--font-2);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-3)}.cs-dialog__list{display:grid;gap:8px;padding-left:0;list-style:none}.cs-dialog__list li{position:relative;padding-left:18px;font-family:var(--font-2);font-size:15px;line-height:1.5;color:var(--color-6)}.cs-dialog__list li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--color-3)}.cs-dialog__tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.cs-dialog__actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px;padding-top:20px;border-top:1px solid rgba(6,19,46,.1)}@media (max-width:600px){.cs-dialog__scroll{padding:20px}}@media (prefers-reduced-motion:reduce){.cs-dialog{transition:none}}</style>
+<style data-8b-part="universal-responsive">@layer base{html,body{overflow-x:clip;max-width:100%;overscroll-behavior-y:none}a,button,summary,label,input[type="radio"]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.cs-dialog__scroll{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}}@layer sections{#navigation{padding-top:max(14px,env(safe-area-inset-top));padding-left:max(var(--space-1),env(safe-area-inset-left));padding-right:max(var(--space-1),env(safe-area-inset-right))}#footer{padding-bottom:max(28px,env(safe-area-inset-bottom))}@media (min-width:761px) and (max-width:1080px){#navigation .m-link-2{padding:0 12px;font-size:14px}#navigation .nav-logo{padding:0 16px;font-size:20px}#opening .op-copy{max-width:48%}#opening .op-window{inset:108px var(--space-1) 6vh 53%}#opening .op-statement{font-size:clamp(26px,3.6vw,38px)}#kit .kit-grid{grid-template-columns:minmax(0,1fr);gap:32px}#kit .kit-head{position:static}#visit .visit-zoom{inset:0 clamp(360px,46vw,520px) 0 0}#visit .visit-card{width:min(480px,100%)}}@media (max-width:420px){#opening .op-statement{font-size:clamp(22px,6.4vw,26px)}#opening .op-body{font-size:14.5px}.hero-socials{gap:8px}.hero-socials__label{width:100%}.hero-social{width:36px;height:36px}.m-btn{min-height:50px;padding:5px 5px 5px 20px;gap:12px;font-size:15px}.m-btn__disc{width:40px;height:40px}#visit .visit-card{padding:24px 20px}#packs .packs-nights__option{padding:0 14px 0 12px;font-size:14px}#footer .social-pill{padding:0 13px 0 11px;font-size:13px;min-height:40px}}@media (max-width:350px){#navigation .nav-cta .m-btn__label{display:none}#navigation .nav-cta{padding:4px;min-height:46px}.hero-social{width:34px;height:34px}#kit .kit-index__link{font-size:9px;padding:0 1px}}@media (max-height:540px) and (orientation:landscape){#opening .op-window{inset:78px var(--space-1) 4vh 55%}#opening .op-screen--2{padding-top:88px;padding-bottom:6vh;min-height:auto}#opening .op-statement{font-size:clamp(22px,3vw,30px)}.cs-dialog{max-height:calc(100svh - 20px)}.cs-dialog__scroll{max-height:calc(100svh - 20px);padding:16px 20px}}@media (min-width:1800px){:root{--space-1:clamp(32px,6vw,140px)}#opening .op-copy{max-width:min(42%,720px)}#opening .op-window{inset:130px var(--space-1) 7vh max(52%,calc(100% - 880px))}#kit .kit-grid,#packs .packs-grid,#packs .packs-head,#how,#fitting .fit-grid,#routes,#trips .trips-head,#trips .trips-stage,#faq,#footer .foot-top,#footer .foot-legal{max-width:1680px;margin-inline:auto}#visit .visit-zoom{inset:0 clamp(540px,38vw,780px) 0 0}#visit .visit-card{margin-right:max(0px,calc((100vw - 1680px)/2))}}@media (max-width:760px){#kit .kit-index{bottom:max(12px,env(safe-area-inset-bottom))}#visit .visit-card{padding-bottom:max(28px,env(safe-area-inset-bottom))}}}</style>
+</head>
+<style data-8b-part="apple-polish">@layer base{html{scroll-padding-top: 88px;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;text-rendering: optimizeLegibility}::selection{background: var(--color-3);color: var(--color-5)}}@layer atoms{.scroll-progress{position: fixed;inset: 0 0 auto 0;z-index: 90;height: 2.5px;pointer-events: none;background: linear-gradient(90deg,var(--color-3),#5b6bff,#7cc8f8);transform-origin: 0 50%;transform: scaleX(var(--scroll-p,0));will-change: transform}.m-btn{box-shadow: 0 2px 6px rgba(6,19,46,0.06),0 12px 28px rgba(6,19,46,0.08),inset 0 1px 0 rgba(255,255,255,0.85);transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0);transition: transform 0.45s cubic-bezier(0.22,1,0.36,1),box-shadow 0.45s cubic-bezier(0.22,1,0.36,1);will-change: transform}.m-btn::after{content: "";position: absolute;inset: 0;z-index: 0;pointer-events: none;background: linear-gradient(115deg,transparent 25%,rgba(255,255,255,0.32) 48%,transparent 72%);transform: translateX(-120%);transition: transform 0.75s cubic-bezier(0.22,1,0.36,1)}.m-btn__label,.m-btn__disc{position: relative;z-index: 1}.m-btn:active{transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0) scale(0.96);transition-duration: 0.14s}@media (hover: hover){.m-btn:hover{box-shadow: 0 6px 18px rgba(43,59,255,0.22),0 20px 40px rgba(43,59,255,0.16)}.m-btn:hover::after{transform: translateX(120%)}}.m-round{transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0);transition: transform 0.42s cubic-bezier(0.22,1,0.36,1),background-color 0.32s cubic-bezier(0.22,1,0.36,1),color 0.32s cubic-bezier(0.22,1,0.36,1),box-shadow 0.42s cubic-bezier(0.22,1,0.36,1);box-shadow: 0 1px 2px rgba(6,19,46,0.05);will-change: transform}.m-round:active{transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0) scale(0.92);transition-duration: 0.12s}@media (hover: hover){.m-round:hover{box-shadow: 0 8px 22px rgba(43,59,255,0.28)}}}@layer sections{#navigation .nav-logo{background: color-mix(in srgb,var(--color-5) 78%,transparent);-webkit-backdrop-filter: saturate(180%) blur(20px);backdrop-filter: saturate(180%) blur(20px);border: 1px solid color-mix(in srgb,var(--color-5) 65%,transparent);box-shadow: 0 2px 10px rgba(6,19,46,0.05),0 10px 26px rgba(6,19,46,0.06);transition: transform 0.35s cubic-bezier(0.22,1,0.36,1),box-shadow 0.35s cubic-bezier(0.22,1,0.36,1)}#navigation .nav-logo:hover{box-shadow: 0 6px 20px rgba(6,19,46,0.1)}#navigation .nav-logo:active{transform: scale(0.96)}#navigation .m-link-2{background: color-mix(in srgb,var(--color-5) 74%,transparent);-webkit-backdrop-filter: saturate(180%) blur(20px);backdrop-filter: saturate(180%) blur(20px);border: 1px solid color-mix(in srgb,var(--color-5) 60%,transparent);box-shadow: 0 2px 8px rgba(6,19,46,0.04)}#kit .kit-card{transition: transform 0.55s cubic-bezier(0.22,1,0.36,1),box-shadow 0.55s cubic-bezier(0.22,1,0.36,1)}#kit .kit-card__media img{transition: transform 0.85s cubic-bezier(0.22,1,0.36,1)}@media (hover: hover){#kit .kit-card:hover{box-shadow: 0 8px 24px rgba(6,19,46,0.07),0 24px 48px rgba(6,19,46,0.08)}#kit .kit-card:hover .kit-card__media img{transform: scale(1.045)}}#packs .pack{position: relative;overflow: hidden;transition: border-color 0.45s cubic-bezier(0.22,1,0.36,1),box-shadow 0.55s cubic-bezier(0.22,1,0.36,1)}#packs .pack::before{content: "";position: absolute;inset: 0;pointer-events: none;opacity: 0;background: radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(180,221,248,0.14),transparent 58%);transition: opacity 0.45s cubic-bezier(0.22,1,0.36,1)}#packs .pack__media img{transition: transform 0.85s cubic-bezier(0.22,1,0.36,1)}@media (hover: hover){#packs .pack:hover{border-color: color-mix(in srgb,var(--color-4) 38%,transparent);box-shadow: 0 20px 56px rgba(0,0,0,0.28)}#packs .pack:hover::before{opacity: 1}#packs .pack:hover .pack__media img{transform: scale(1.04)}}#faq .faq-item{transition: box-shadow 0.4s cubic-bezier(0.22,1,0.36,1),transform 0.4s cubic-bezier(0.22,1,0.36,1)}@media (hover: hover){#faq .faq-item:hover{box-shadow: 0 6px 20px rgba(6,19,46,0.07)}}@supports (interpolate-size: allow-keywords){#faq .faq-item{interpolate-size: allow-keywords}#faq .faq-item::details-content{block-size: 0;overflow: clip;opacity: 0;transition: block-size 0.42s cubic-bezier(0.22,1,0.36,1),opacity 0.32s ease,content-visibility 0.42s allow-discrete}#faq .faq-item[open]::details-content{block-size: auto;opacity: 1}}}.social-row{display: flex;flex-wrap: wrap;gap: 10px}.social-pill{position: relative;display: inline-flex;align-items: center;gap: 9px;min-height: 44px;padding: 0 16px 0 13px;border-radius: var(--radius-1);text-decoration: none;font-family: var(--font-2);font-size: 14px;font-weight: 500;line-height: 1;border: 1px solid color-mix(in srgb,var(--color-5) 18%,transparent);background: color-mix(in srgb,var(--color-5) 7%,transparent);color: var(--color-5);-webkit-backdrop-filter: saturate(160%) blur(14px);backdrop-filter: saturate(160%) blur(14px);transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0);transition: transform 0.38s cubic-bezier(0.22,1,0.36,1),background-color 0.3s ease,border-color 0.3s ease,color 0.3s ease,box-shadow 0.38s cubic-bezier(0.22,1,0.36,1);will-change: transform}.social-pill svg{width: 17px;height: 17px;flex: none;fill: currentColor;transition: transform 0.35s cubic-bezier(0.22,1,0.36,1)}.social-pill:active{transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0) scale(0.95)}@media (hover: hover){.social-pill:hover{border-color: var(--brand,var(--color-5));background: color-mix(in srgb,var(--brand,#fff) 18%,transparent);box-shadow: 0 8px 26px color-mix(in srgb,var(--brand,#fff) 28%,transparent)}.social-pill:hover svg{transform: scale(1.12);color: var(--brand-ink,#fff)}}.social-pill--github{--brand: #e2e8f0;--brand-ink: #ffffff}.social-pill--linkedin{--brand: #0a66c2;--brand-ink: #5cb0ff}.social-pill--instagram{--brand: #e1306c;--brand-ink: #ff6ea1}.social-pill--youtube{--brand: #ff0000;--brand-ink: #ff5555}.social-pill--x{--brand: #f8fafc;--brand-ink: #ffffff}#footer .foot-links{gap: 10px;align-items: center}.hero-socials{display: flex;flex-wrap: wrap;align-items: center;gap: 12px 14px;margin-top: 26px}.hero-socials__label{font-family: var(--font-2);font-size: 11px;font-weight: 600;letter-spacing: 0.08em;text-transform: uppercase;color: var(--color-6);white-space: nowrap}.hero-socials__list{display: flex;align-items: center;gap: 10px}.hero-social{position: relative;display: inline-grid;place-items: center;width: 42px;height: 42px;border-radius: 50%;background: var(--color-5);color: var(--color-2);text-decoration: none;border: 1px solid color-mix(in srgb,var(--color-2) 6%,transparent);box-shadow: 0 2px 8px rgba(6,19,46,0.06),0 8px 18px rgba(6,19,46,0.06);transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0);transition: transform 0.36s cubic-bezier(0.22,1,0.36,1),background 0.28s ease,color 0.28s ease,box-shadow 0.36s cubic-bezier(0.22,1,0.36,1),border-color 0.28s ease;will-change: transform}.hero-social svg{width: 17px;height: 17px;fill: currentColor}.hero-social::after{content: attr(data-handle);position: absolute;left: 50%;bottom: calc(100% + 10px);padding: 5px 10px;border-radius: 8px;background: var(--color-2);color: var(--color-5);font-family: var(--font-2);font-size: 11px;font-weight: 600;line-height: 1.1;white-space: nowrap;pointer-events: none;opacity: 0;transform: translate(-50%,6px) scale(0.95);transition: opacity 0.22s ease,transform 0.26s cubic-bezier(0.22,1,0.36,1);box-shadow: 0 8px 20px rgba(6,19,46,0.22)}.hero-social:active{transform: translate3d(var(--mag-x,0px),var(--mag-y,0px),0) scale(0.92)}@media (hover: hover){.hero-social:hover{color: #ffffff;border-color: transparent;box-shadow: 0 10px 24px color-mix(in srgb,var(--brand-shadow,var(--color-2)) 34%,transparent)}.hero-social:hover::after,.hero-social:focus-visible::after{opacity: 1;transform: translate(-50%,0) scale(1)}.hero-social--instagram:hover{background: radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);--brand-shadow: #d6249f}.hero-social--youtube:hover{background: #ff0000;--brand-shadow: #ff0000}.hero-social--x:hover{background: #000000;--brand-shadow: #000000}.hero-social--github:hover{background: #181717;--brand-shadow: #181717}.hero-social--linkedin:hover{background: #0a66c2;--brand-shadow: #0a66c2}}@media (max-width: 760px){.hero-socials{margin-top: 20px;gap: 10px}.hero-social{width: 38px;height: 38px}.hero-social svg{width: 16px;height: 16px}}@media (prefers-reduced-motion: reduce){.social-pill,.hero-social,.hero-social::after{transition: none !important;transform: none !important}}}@media (prefers-reduced-motion: reduce){.scroll-progress{display: none}.m-btn,.m-round,#kit .kit-card,#kit .kit-card__media img,#packs .pack__media img{transition: none !important;transform: none !important}.m-btn::after,#packs .pack::before{display: none}}</style>
+<style data-8b-part="liquid-glass">@layer atoms{.hero-social,.m-btn,.m-round,.social-pill,#packs .packs-nights__option,#navigation .nav-logo,#navigation .m-link-2,#faq .faq-item,#footer .m-field{background-origin:border-box;background-clip:border-box;background-repeat:no-repeat}.m-btn{background: linear-gradient(160deg,rgba(255,255,255,0.82) 0%,rgba(255,255,255,0.48) 54%,rgba(235,244,252,0.64) 100%);-webkit-backdrop-filter: saturate(190%) blur(22px);backdrop-filter: saturate(190%) blur(22px);border: 1px solid rgba(255,255,255,0.78);box-shadow: inset 0 1px 0 rgba(255,255,255,0.96),inset 0 -1px 0 rgba(6,19,46,0.06),0 4px 12px rgba(6,19,46,0.06),0 16px 34px rgba(6,19,46,0.09)}@media (hover: hover){.m-btn:hover{border-color: rgba(43,59,255,0.35);box-shadow: inset 0 1px 0 rgba(255,255,255,0.45),0 8px 22px rgba(43,59,255,0.24),0 22px 46px rgba(43,59,255,0.16)}}.m-round{background: linear-gradient(155deg,rgba(255,255,255,0.78) 0%,rgba(221,235,246,0.62) 100%);-webkit-backdrop-filter: saturate(180%) blur(18px);backdrop-filter: saturate(180%) blur(18px);border: 1px solid rgba(255,255,255,0.75);box-shadow: inset 0 1px 0 rgba(255,255,255,0.92),inset 0 -1px 0 rgba(6,19,46,0.06),0 4px 12px rgba(6,19,46,0.07)}@media (hover: hover){.m-round:hover{background: var(--color-3);border-color: rgba(255,255,255,0.35);box-shadow: inset 0 1px 0 rgba(255,255,255,0.4),0 10px 24px rgba(43,59,255,0.3)}}}@layer sections{#navigation .nav-logo{background: linear-gradient(160deg,rgba(255,255,255,0.94) 0%,rgba(244,248,255,0.84) 100%);-webkit-backdrop-filter: saturate(200%) blur(24px);backdrop-filter: saturate(200%) blur(24px);border: 1px solid rgba(255,255,255,0.92);box-shadow: inset 0 1px 0 rgba(255,255,255,1),0 6px 22px rgba(6,19,46,0.12)}#navigation .m-link-2{background: linear-gradient(160deg,rgba(255,255,255,0.92) 0%,rgba(242,247,255,0.82) 100%);-webkit-backdrop-filter: saturate(200%) blur(24px);backdrop-filter: saturate(200%) blur(24px);border: 1px solid rgba(255,255,255,0.88);box-shadow: inset 0 1px 0 rgba(255,255,255,0.98),0 4px 16px rgba(6,19,46,0.1)}.hero-social{background: linear-gradient(155deg,rgba(255,255,255,0.86) 0%,rgba(255,255,255,0.5) 58%,rgba(230,241,250,0.68) 100%);-webkit-backdrop-filter: saturate(190%) blur(20px);backdrop-filter: saturate(190%) blur(20px);border: 1px solid rgba(255,255,255,0.82);box-shadow: inset 0 1px 0 rgba(255,255,255,0.95),inset 0 -1px 0 rgba(6,19,46,0.06),0 4px 12px rgba(6,19,46,0.07),0 10px 22px rgba(6,19,46,0.06)}@media (max-width: 760px){#kit .kit-index{background: linear-gradient(160deg,rgba(255,255,255,0.84) 0%,rgba(255,255,255,0.58) 100%);-webkit-backdrop-filter: saturate(190%) blur(22px);backdrop-filter: saturate(190%) blur(22px);border: 1px solid rgba(255,255,255,0.78);box-shadow: inset 0 1px 0 rgba(255,255,255,0.95),0 10px 30px rgba(6,19,46,0.14)}}#packs .packs-nights__option{background: linear-gradient(160deg,rgba(255,255,255,0.14) 0%,rgba(255,255,255,0.04) 60%,rgba(180,221,248,0.08) 100%);-webkit-backdrop-filter: saturate(180%) blur(18px);backdrop-filter: saturate(180%) blur(18px);border: 1px solid rgba(255,255,255,0.22);box-shadow: inset 0 1px 0 rgba(255,255,255,0.28),inset 0 -1px 0 rgba(0,0,0,0.18)}#packs .packs-nights__option:has(input:checked){background: linear-gradient(160deg,#3c4bff 0%,var(--color-3) 100%);color: var(--color-5);border-color: rgba(255,255,255,0.36);box-shadow: inset 0 1px 0 rgba(255,255,255,0.42),0 8px 24px rgba(43,59,255,0.42)}#packs .packs-nights__option:has(input:checked) input{border-color: var(--color-5);background: var(--color-5)}#packs .pack .m-badge-2{background: rgba(43,59,255,0.18);border: 1px solid rgba(110,128,255,0.28);color: #dfe6ff}#packs .pack__price{color: #b9c5ff}#packs .m-round,#footer .m-btn{background: linear-gradient(160deg,rgba(255,255,255,0.96) 0%,rgba(242,247,255,0.9) 100%);border: 1px solid rgba(255,255,255,0.92);box-shadow: inset 0 1px 0 rgba(255,255,255,1),0 8px 24px rgba(0,0,0,0.24)}.social-pill{background: linear-gradient(160deg,rgba(255,255,255,0.15) 0%,rgba(255,255,255,0.05) 58%,rgba(180,221,248,0.09) 100%);-webkit-backdrop-filter: saturate(185%) blur(20px);backdrop-filter: saturate(185%) blur(20px);border: 1px solid rgba(255,255,255,0.22);box-shadow: inset 0 1px 0 rgba(255,255,255,0.34),inset 0 -1px 0 rgba(0,0,0,0.22),0 8px 24px rgba(0,0,0,0.24)}#footer .m-field{background: linear-gradient(160deg,rgba(255,255,255,0.12) 0%,rgba(255,255,255,0.04) 100%);-webkit-backdrop-filter: saturate(170%) blur(18px);backdrop-filter: saturate(170%) blur(18px);border: 1px solid rgba(255,255,255,0.24);box-shadow: inset 0 1px 0 rgba(255,255,255,0.2),inset 0 2px 10px rgba(0,0,0,0.14);transition: border-color 0.3s ease,box-shadow 0.3s ease,background 0.3s ease}#footer .m-field:focus-visible{outline: none;border-color: rgba(180,221,248,0.72);box-shadow: inset 0 1px 0 rgba(255,255,255,0.28),0 0 0 3px rgba(43,59,255,0.38)}#faq .faq-item{background: linear-gradient(165deg,rgba(255,255,255,0.88) 0%,rgba(244,248,252,0.72) 100%);-webkit-backdrop-filter: saturate(170%) blur(16px);backdrop-filter: saturate(170%) blur(16px);border: 1px solid rgba(255,255,255,0.82);box-shadow: inset 0 1px 0 rgba(255,255,255,0.95),0 4px 16px rgba(6,19,46,0.04)}@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))){.m-btn,.hero-social,#navigation .nav-logo,#navigation .m-link-2,#faq .faq-item{background: var(--color-5)}.social-pill,#packs .packs-nights__option,#footer .m-field{background: rgba(255,255,255,0.1)}}}</style>
+<style data-8b-part="portfolio-tweaks">@layer sections{picture{display: contents}#routes .routes-photo img{object-position: 50% 18%}#faq .faq-photo img{object-position: 50% 20%}#visit .visit-zoom img{object-position: 50% 18%}@media (min-width: 761px){#visit .visit-frame{background: linear-gradient(180deg,#e5e1e4 0%,#dcd8dc 55%,#cfcacd 100%)}#visit .visit-zoom{inset: 0 clamp(440px,40vw,600px) 0 0;-webkit-mask-image: linear-gradient(90deg,#000 80%,transparent 100%);mask-image: linear-gradient(90deg,#000 80%,transparent 100%)}#visit .visit-zoom img{object-position: 50% 22%}}@media (max-width: 760px){#visit .visit-zoom{inset: 0 0 42% 0}#visit .visit-zoom img{object-position: 50% 18%}}#kit .kit-card__price{font-size: 16px;font-weight: 500}#kit .kit-index__link{min-width: 0}@media (max-width: 760px){#kit .kit-index__link{font-size: clamp(9.5px,2.65vw,12px);padding: 0 2px;white-space: nowrap;overflow: hidden;text-overflow: ellipsis}}#packs .pack__price data{display: inline-block;max-width: 100%;overflow-wrap: break-word}#footer .foot-form__msg{min-height: 1.5em}#opening .op-copy .op-eyebrow{margin-bottom: 14px;font-family: var(--font-2);font-size: 14px;font-weight: 600;letter-spacing: 0.04em;text-transform: uppercase;color: var(--color-3)}#opening .op-actions{display: flex;flex-wrap: wrap;align-items: center;gap: 16px 24px;margin-top: 30px}#opening .op-actions .m-btn{margin-top: 0}@media (max-width: 760px){#opening .op-actions{margin-top: 18px}#opening .op-photo{object-position: 50% 15%}}}</style>
+<body class="m-text">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="icon-instagram" viewBox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></symbol>
+  <symbol id="icon-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+  <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+</svg>
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header id="navigation" class="nav" data-8b-section="navigation" popover data-8b-bar="hide" data-8b-bar-after="96px">
+  <a class="nav-logo" href="#opening">Binod</a>
+  <nav id="nav-links" class="nav-links" aria-label="Main">
+    <ul>
+      <li><a class="m-link-2" href="#kit">Projects</a></li>
+      <li><a class="m-link-2" href="#packs">Deep dives</a></li>
+      <li><a class="m-link-2" href="#how">Process</a></li>
+      <li><a class="m-link-2" href="#care">Stack</a></li>
+      <li><a class="m-link-2" href="#visit">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="nav-end">
+    <a class="m-link-2 nav-resume" href="resume.pdf" download="Binod_Bishwakarma_Resume.pdf">Resume</a>
+    <a class="m-btn nav-cta" href="#visit"><span class="m-btn__label">Get in touch</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    <button class="m-round nav-menu" type="button" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" popovertarget="navigation"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section id="opening" class="op" data-8b-section="opening" aria-labelledby="op-title">
+  <div class="op-track"><div class="op-stage">
+    <div class="op-window">
+      <div class="op-zoom"><div class="op-intro"><div class="op-drift">
+        <picture><source srcset="binod-portrait.webp" type="image/webp"><img class="op-photo" src="binod-portrait.jpg" alt="Black-and-white portrait of Binod Bishwakarma wearing sunglasses" width="1280" height="1280" fetchpriority="high" decoding="sync"></picture>
+      </div></div></div>
+      <div class="op-shade"></div>
+    </div>
+  </div></div>
+  <div class="op-screen op-screen--2">
+    <div class="op-copy">
+      <p class="op-eyebrow">Binod Bishwakarma · Bengaluru, India</p>
+      <h1 id="op-title" class="op-statement m-text-6">AI systems and full-stack software, built to hold up in production.</h1>
+      <p class="op-body">I’m an AI/ML and Full-Stack Engineer studying Computer Science at Dayananda Sagar University. I fine-tune 7B code models, architect hybrid RAG pipelines, and ship multi-tenant SaaS and offline-first web apps.</p>
+      <div class="op-actions">
+        <a class="m-btn" href="#kit"><span class="m-btn__label">View projects</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+        <a class="m-link" href="#how">How I build</a>
+      </div>
+      <div class="hero-socials">
+        <span class="hero-socials__label">Follow the build</span>
+        <div class="hero-socials__list" aria-label="Follow Binod">
+          <a class="hero-social hero-social--instagram" href="https://www.instagram.com/buildwithbinod/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@buildwithbinod)" data-handle="@buildwithbinod"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-instagram"/></svg></a>
+          <a class="hero-social hero-social--youtube" href="https://www.youtube.com/channel/UC-XwEdS8YNQbaM4HCs3PyMQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube" data-handle="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-youtube"/></svg></a>
+          <a class="hero-social hero-social--x" href="https://x.com/imBinodB" target="_blank" rel="noopener noreferrer" aria-label="X (@imBinodB)" data-handle="@imBinodB"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-x"/></svg></a>
+          <a class="hero-social hero-social--github" href="https://github.com/binodbishwakarama-max" target="_blank" rel="noopener noreferrer" aria-label="GitHub (binodbishwakarama-max)" data-handle="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg></a>
+          <a class="hero-social hero-social--linkedin" href="https://linkedin.com/in/binodbishwakarama" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-handle="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-linkedin"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="kit" class="kit" data-8b-section="kit" aria-labelledby="kit-title" data-index-label="Selected projects">
+  <div class="kit-grid">
+    <div class="kit-head">
+      <h2 id="kit-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Six shipped builds, end to end.</h2>
+      <p class="kit-intro m-text-7">From a quantized 7B code reviewer with an open benchmark to multi-tenant WhatsApp automation and offline-first healthcare tools.</p>
+      <a class="m-btn" href="https://github.com/binodbishwakarama-max" target="_blank" rel="noopener noreferrer"><span class="m-btn__label">GitHub profile</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <ol class="kit-cards" data-8b-items>
+      <li id="kit-tents" class="kit-card m-surface" data-project="prism" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: -2.5deg; --kit-kit-tents-rotate-to: 2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Developer writing code on a laptop for Prism Review" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">Prism Review</h3>
+          <p class="m-text-7">Open-source AI code review system combining QLoRA fine-tuned Qwen2.5-Coder-7B, hybrid BM25 + dense RRF retrieval, and AWQ 4-bit vLLM serving.</p>
+          <p class="kit-card__price m-text-5">0.9304 F1 · 40.5ms p50</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://github.com/binodbishwakarama-max/codeagent" target="_blank" rel="noopener noreferrer" aria-label="View Prism Review on GitHub"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+      <li id="kit-sleep" class="kit-card m-surface" data-project="replysync" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: 2.5deg; --kit-kit-tents-rotate-to: -2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Team collaborating on SaaS automation workflows for ReplySync" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">ReplySync</h3>
+          <p class="m-text-7">Multi-tenant WhatsApp CRM with encrypted tenant credential vaults, Supabase Row-Level Security, async webhook queues, and automated drip follow-ups.</p>
+          <p class="kit-card__price m-text-5">Next.js · Supabase · FastAPI</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://aiautomation-two.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open ReplySync live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+      <li id="kit-packs" class="kit-card m-surface" data-project="healthlens" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: -2.5deg; --kit-kit-tents-rotate-to: 2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/5207089/pexels-photo-5207089.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Medical and healthcare setting representing HealthLens" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">HealthLens</h3>
+          <p class="m-text-7">Multilingual AI healthcare PWA for rural communities featuring an on-device Red-Flag Emergency Engine, 7-language voice guidance, and offline caching.</p>
+          <p class="kit-card__price m-text-5">PWA · Voice AI · 7 Languages</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://aihealth-ijnb.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open HealthLens live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+      <li id="kit-cook" class="kit-card m-surface" data-project="mindflow" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: 2.5deg; --kit-kit-tents-rotate-to: -2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/33936499/pexels-photo-33936499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Study workspace representing MindFlow adaptive learning platform" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">MindFlow</h3>
+          <p class="m-text-7">Adaptive AI study platform turning PDFs into grounded quizzes, flashcards, and spaced-repetition schedules via PostgreSQL pgvector similarity search.</p>
+          <p class="kit-card__price m-text-5">RAG · pgvector · Next.js</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://www.mindflowlearn.co.in/" target="_blank" rel="noopener noreferrer" aria-label="Open MindFlow live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+      <li id="kit-boots" class="kit-card m-surface" data-project="smartnews" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: -2.5deg; --kit-kit-tents-rotate-to: 2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/11366392/pexels-photo-11366392.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Digital news and information feed representing SmartNews" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">SmartNews</h3>
+          <p class="m-text-7">NLP news intelligence pipeline with scheduled aggregation workers, cosine-similarity deduplication, executive summaries, and semantic search.</p>
+          <p class="kit-card__price m-text-5">NLP · FastAPI · Docker</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://smartnewsap.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open SmartNews live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+      <li id="kit-shells" class="kit-card m-surface" data-project="attendance" tabindex="0" role="button" aria-haspopup="dialog" style="--kit-kit-tents-rotate-from: 2.5deg; --kit-kit-tents-rotate-to: -2.5deg">
+        <div class="kit-card__media"><img src="https://images.pexels.com/photos/7742816/pexels-photo-7742816.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Classroom desk and notebook representing Class Attendance Tracker" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="kit-card__body">
+          <h3 class="kit-card__title m-text-4">Attendance Tracker</h3>
+          <p class="m-text-7">Offline-first academic PWA with zero backend dependency, deterministic local storage sync, and fast mobile-first session and threshold tracking.</p>
+          <p class="kit-card__price m-text-5">Offline PWA · Local Sync</p>
+          <span class="cs-cue">Read case study &rarr;</span>
+        </div>
+        <a class="m-round kit-card__go" href="https://binodbishwakarama-max.github.io/attendance-tracker/" target="_blank" rel="noopener noreferrer" aria-label="Open Class Attendance Tracker"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </li>
+    </ol>
+    <nav class="kit-index" aria-label="Selected projects">
+      <ol class="kit-index__list" data-8b-items>
+        <li><a class="kit-index__link" href="#kit-tents">Prism</a></li>
+        <li><a class="kit-index__link" href="#kit-sleep">ReplySync</a></li>
+        <li><a class="kit-index__link" href="#kit-packs">HealthLens</a></li>
+        <li><a class="kit-index__link" href="#kit-cook">MindFlow</a></li>
+        <li><a class="kit-index__link" href="#kit-boots">SmartNews</a></li>
+        <li><a class="kit-index__link" href="#kit-shells">Attendance</a></li>
+      </ol>
+      <span class="kit-index__marker" aria-hidden="true"></span>
+    </nav>
+  </div>
+</section>
+<section id="packs" class="packs" data-8b-section="packs" aria-labelledby="packs-title">
+  <div class="packs-head">
+    <h2 id="packs-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Flagship deep dives, measured in production.</h2>
+    <p class="packs-intro m-text-8">Toggle the lens to inspect the headline result, serving footprint, or core architecture behind each flagship build.</p>
+    <fieldset class="packs-nights">
+      <legend class="m-text-5">View</legend>
+      <label class="packs-nights__option"><input type="radio" name="pack-nights" value="2" checked><span>Result</span></label>
+      <label class="packs-nights__option"><input type="radio" name="pack-nights" value="3"><span>Architecture</span></label>
+      <label class="packs-nights__option"><input type="radio" name="pack-nights" value="7"><span>Footprint</span></label>
+    </fieldset>
+  </div>
+  <ul class="packs-grid" data-8b-items data-8b-box="packs-grid@section">
+    <li class="pack m-surface-2" data-project="prism" tabindex="0" role="button" aria-haspopup="dialog" data-8b-box="pack" style="--packs-li-pack-rotate-from: -9deg">
+      <div class="pack__media"><img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Developer reviewing code for Prism Review" width="1200" height="750" loading="lazy" decoding="async"></div>
+      <div class="pack__body">
+        <h3 class="m-text-4">Prism Review</h3>
+        <ul class="pack__items" data-8b-items>
+          <li class="m-badge-2">Qwen2.5-Coder-7B</li>
+          <li class="m-badge-2">QLoRA + LoRA</li>
+          <li class="m-badge-2">BM25 + Dense RRF</li>
+          <li class="m-badge-2">AWQ 4-bit vLLM</li>
+          <li class="m-badge-2">120-PR benchmark</li>
+        </ul>
+        <div class="pack__foot">
+          <p class="pack__price m-text-4"><data value="0.9304 F1" data-price-2="0.9304 F1" data-price-3="Hybrid RRF + Verify" data-price-7="5.8 GB · 40.5ms">0.9304 F1</data></p>
+          <a class="m-round" href="https://huggingface.co/spaces/Vinod8848/prism-review" target="_blank" rel="noopener noreferrer" aria-label="Try Prism Review on Hugging Face Spaces"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </li>
+    <li class="pack m-surface-2" data-project="replysync" tabindex="0" role="button" aria-haspopup="dialog" data-8b-box="pack" style="--packs-li-pack-rotate-from: 6deg">
+      <div class="pack__media"><img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Multi-tenant CRM collaboration for ReplySync" width="1200" height="750" loading="lazy" decoding="async"></div>
+      <div class="pack__body">
+        <h3 class="m-text-4">ReplySync</h3>
+        <ul class="pack__items" data-8b-items>
+          <li class="m-badge-2">Next.js App Router</li>
+          <li class="m-badge-2">Supabase RLS</li>
+          <li class="m-badge-2">Encrypted vaults</li>
+          <li class="m-badge-2">Webhook queue</li>
+          <li class="m-badge-2">Drip workflows</li>
+        </ul>
+        <div class="pack__foot">
+          <p class="pack__price m-text-4"><data value="Multi-tenant" data-price-2="Multi-tenant" data-price-3="Idempotent Queue" data-price-7="Tenant RLS Vaults">Multi-tenant</data></p>
+          <a class="m-round" href="https://aiautomation-two.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open ReplySync live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </li>
+    <li class="pack m-surface-2" data-project="healthlens" tabindex="0" role="button" aria-haspopup="dialog" data-8b-box="pack" style="--packs-li-pack-rotate-from: -4deg">
+      <div class="pack__media"><img src="https://images.pexels.com/photos/5207089/pexels-photo-5207089.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Healthcare interface representing HealthLens" width="1200" height="750" loading="lazy" decoding="async"></div>
+      <div class="pack__body">
+        <h3 class="m-text-4">HealthLens</h3>
+        <ul class="pack__items" data-8b-items>
+          <li class="m-badge-2">Red-Flag engine</li>
+          <li class="m-badge-2">7-language voice</li>
+          <li class="m-badge-2">Service Workers</li>
+          <li class="m-badge-2">IndexedDB cache</li>
+          <li class="m-badge-2">FastAPI + LLMs</li>
+        </ul>
+        <div class="pack__foot">
+          <p class="pack__price m-text-4"><data value="7 Languages" data-price-2="7 Languages" data-price-3="On-device Triage" data-price-7="Offline-first PWA">7 Languages</data></p>
+          <a class="m-round" href="https://aihealth-ijnb.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open HealthLens live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </li>
+    <li class="pack m-surface-2" data-project="mindflow" tabindex="0" role="button" aria-haspopup="dialog" data-8b-box="pack" style="--packs-li-pack-rotate-from: 10deg">
+      <div class="pack__media"><img src="https://images.pexels.com/photos/33936499/pexels-photo-33936499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Adaptive learning workspace representing MindFlow" width="1200" height="750" loading="lazy" decoding="async"></div>
+      <div class="pack__body">
+        <h3 class="m-text-4">MindFlow</h3>
+        <ul class="pack__items" data-8b-items>
+          <li class="m-badge-2">pgvector HNSW</li>
+          <li class="m-badge-2">PDF chunking</li>
+          <li class="m-badge-2">Quiz generator</li>
+          <li class="m-badge-2">Flashcards</li>
+          <li class="m-badge-2">Spaced repetition</li>
+        </ul>
+        <div class="pack__foot">
+          <p class="pack__price m-text-4"><data value="pgvector RAG" data-price-2="pgvector RAG" data-price-3="Grounded PDFs" data-price-7="Live Web App">pgvector RAG</data></p>
+          <a class="m-round" href="https://www.mindflowlearn.co.in/" target="_blank" rel="noopener noreferrer" aria-label="Open MindFlow live app"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </li>
+  </ul>
+</section>
+<section id="how" class="how" data-8b-section="how" aria-labelledby="how-title">
+  <div class="how-head">
+    <h2 id="how-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">How I build</h2>
+    <p class="how-intro m-text-6" data-8b-motion="fill" data-8b-split="words">Four steps from a rough problem statement to a live, benchmarked product.</p>
+  </div>
+  <ol class="how-steps" data-8b-items>
+    <li class="how-step">
+      <span class="how-step__num m-text-5" aria-hidden="true">01</span>
+      <h3 class="how-step__title m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Scope</h3>
+      <p class="how-step__text m-text-7">Pin down the real bottleneck, failure modes, and measurable target before picking a model or writing UI code.</p>
+    </li>
+    <li class="how-step">
+      <span class="how-step__num m-text-5" aria-hidden="true">02</span>
+      <h3 class="how-step__title m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Architect</h3>
+      <p class="how-step__text m-text-7">Keep the foundation durable: Next.js App Router, FastAPI, PostgreSQL with pgvector, and strict tenant isolation via RLS.</p>
+    </li>
+    <li class="how-step">
+      <span class="how-step__num m-text-5" aria-hidden="true">03</span>
+      <h3 class="how-step__title m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Ship &amp; measure</h3>
+      <p class="how-step__text m-text-7">Containerize, deploy live, and verify what matters—latency, VRAM, false-positive rate, F1, or offline resilience.</p>
+    </li>
+    <li class="how-step">
+      <span class="how-step__num m-text-5" aria-hidden="true">04</span>
+      <h3 class="how-step__title m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Iterate</h3>
+      <p class="how-step__text m-text-7">Add verification passes, negative examples, and tighter feedback loops until the system stays reliable under real load.</p>
+    </li>
+  </ol>
+</section>
+<section id="fitting" class="fitting" data-8b-section="fitting" aria-labelledby="fitting-title">
+  <div class="fit-grid">
+    <div class="fit-frame">
+      <figure class="fit-photo"><img src="https://images.pexels.com/photos/4078342/pexels-photo-4078342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Abstract hardware and computing visual for AI engineering" width="1200" height="1500" loading="lazy" decoding="async"></figure>
+      <figure class="fit-photo"><img src="https://images.pexels.com/photos/4974912/pexels-photo-4974912.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Developer working on full-stack frontend code" width="1200" height="1600" loading="lazy" decoding="async"></figure>
+      <figure class="fit-photo"><img src="https://images.pexels.com/photos/17489156/pexels-photo-17489156.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Server and systems visual representing backend architecture" width="1200" height="1500" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="fit-copy">
+      <div class="fit-head">
+        <h2 id="fitting-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Three layers, one owner.</h2>
+        <p class="fit-intro m-text-7">I work across the model, the API, and the interface so retrieval, latency, and UX never get lost between handoffs.</p>
+      </div>
+      <ol class="fit-stories" data-8b-items data-8b-fixed="3">
+        <li class="fit-story">
+          <h3 class="m-text-6">AI &amp; Machine Learning</h3>
+          <p class="m-text">Fine-tuning 7B models with QLoRA, AWQ 4-bit quantized vLLM inference, hybrid retrieval (BM25 + dense RRF), and agentic workflows built around real evals.</p>
+        </li>
+        <li class="fit-story">
+          <h3 class="m-text-6">Full-Stack &amp; Frontend</h3>
+          <p class="m-text">Intuitive, fast web applications and offline-first Progressive Web Apps with Next.js App Router, React, TypeScript, Tailwind CSS, and Service Workers.</p>
+        </li>
+        <li class="fit-story">
+          <h3 class="m-text-6">Backend &amp; Systems</h3>
+          <p class="m-text">Resilient FastAPI services, multi-tenant architectures, PostgreSQL and pgvector, Supabase Row-Level Security, async webhook pipelines, and Docker deploys.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section id="care" class="care" data-8b-section="care" aria-labelledby="care-title">
+  <div class="care-pin" data-8b-box="care-pin@section">
+    <div class="care-head">
+      <h2 id="care-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">The stack behind every shipped build.</h2>
+      <p class="care-intro m-text-7">Six practical layers from raw documents and model weights to secure multi-tenant APIs and deployed web apps.</p>
+    </div>
+    <ol class="care-track" data-8b-items data-8b-box="care-track@section">
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 1 of 6</p>
+        <h3 class="m-text-6">Retrieval &amp; RAG</h3>
+        <p class="m-text-7">Hybrid BM25 and dense embeddings fused via Reciprocal Rank Fusion, backed by PostgreSQL pgvector HNSW indexing.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/17483867/pexels-photo-17483867.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Data network visual for retrieval and RAG" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 2 of 6</p>
+        <h3 class="m-text-6">Fine-tuning &amp; Evals</h3>
+        <p class="m-text-7">QLoRA 4-bit NF4 base training, LoRA adapters, clean-PR negative examples, and reproducible Hugging Face benchmarks.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/34804005/pexels-photo-34804005.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Modern computing visual for fine-tuning and evaluation" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 3 of 6</p>
+        <h3 class="m-text-6">Quantized Serving</h3>
+        <p class="m-text-7">AWQ 4-bit quantized weights deployed on vLLM to keep VRAM lean and p50 inference latency responsive.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Developer monitoring code and serving performance" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 4 of 6</p>
+        <h3 class="m-text-6">APIs &amp; Security</h3>
+        <p class="m-text-7">FastAPI, Supabase Auth and Row-Level Security, encrypted tenant vaults, idempotent webhooks, and Redis queues.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Code editor representing backend APIs and security" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 5 of 6</p>
+        <h3 class="m-text-6">Frontend &amp; PWAs</h3>
+        <p class="m-text-7">Next.js App Router, React, TypeScript, Tailwind CSS, Service Workers, and IndexedDB for offline-first workflows.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Web development screen representing frontend and PWAs" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+      <li class="care-panel care-panel--photo m-surface">
+        <span class="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <p class="care-step m-text-5">Layer 6 of 6</p>
+        <h3 class="m-text-6">Cloud &amp; Shipping</h3>
+        <p class="m-text-7">Docker containers, GitHub Actions, Hugging Face Spaces, Vercel, and Render with clean Linux server workflows.</p>
+        <div class="care-photo"><img src="https://images.pexels.com/photos/3183136/pexels-photo-3183136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Engineering review session representing shipping and DevOps" width="1200" height="800" loading="lazy" decoding="async"></div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section id="routes" class="routes" data-8b-section="routes" aria-labelledby="routes-title">
+  <figure class="routes-photo" data-8b-motion="window" data-8b-enter="96%"><picture><source srcset="binod-studio.webp" type="image/webp"><img src="binod-studio.jpg" alt="Black-and-white studio portrait of Binod Bishwakarma in a suit and tie" width="1200" height="1200" loading="lazy" decoding="async"></picture></figure>
+  <div class="routes-copy">
+    <h2 id="routes-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Timeline &amp; milestones.</h2>
+    <p class="routes-intro m-text-7">Building independent AI products while pursuing Computer Science in Bengaluru.</p>
+    <table class="routes-table">
+      <caption class="visually-hidden">Experience, education, and flagship milestone timeline</caption>
+      <thead>
+        <tr><th scope="col">Role / Milestone</th><th scope="col">Place</th><th scope="col">Period</th><th scope="col">Focus</th><th scope="col">Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row" class="m-text-4">Founder &amp; AI Systems Architect</th><td>BuildWithBinod</td><td>2025 – Present</td><td>AI &amp; Full-Stack</td><td><span class="m-badge">Active</span></td></tr>
+        <tr><th scope="row" class="m-text-4">B.Tech Computer Science</th><td>Dayananda Sagar Univ.</td><td>Aug 2025 – Present</td><td>AI &amp; Systems</td><td><span class="m-badge">Studying</span></td></tr>
+        <tr><th scope="row" class="m-text-4">Prism Review Benchmark</th><td>Open Source (HF)</td><td>2025 – Present</td><td>120-PR Eval</td><td><span class="m-badge">0.9304 F1</span></td></tr>
+        <tr><th scope="row" class="m-text-4">12th Grade (PCMC)</th><td>Narayana Jr. College</td><td>Mar 2024 – May 2025</td><td>Cricket Captain</td><td><span class="m-badge">Completed</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section id="trips" class="trips" data-8b-section="trips" aria-labelledby="trips-title">
+  <div class="trips-head">
+    <h2 id="trips-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Notes from the builds.</h2>
+    <p class="trips-intro m-text-7">Snapshots and technical decisions pulled straight from the repositories and live deployments.</p>
+  </div>
+  <div class="trips-stage-room"><div class="trips-stage">
+    <ul class="trips-grid" data-8b-items data-8b-fixed="9">
+      <li class="trips-cell"><img src="https://images.pexels.com/photos/18935831/pexels-photo-18935831.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="Workspace setup visual" width="1200" height="1600" loading="lazy" decoding="async"></li>
+      <li class="trips-cell trips-cell--quote m-surface">
+        <blockquote>
+          <p class="trips-quote m-text-4">“Fine-tuned Qwen2.5-Coder-7B with QLoRA and clean-PR negative examples to suppress automated review noise.”</p>
+          <footer class="m-text-7">Prism Review · 0.9304 F1</footer>
+        </blockquote>
+      </li>
+      <li class="trips-cell"><img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="Notebook and product design sketches" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="trips-cell trips-cell--quote m-surface">
+        <blockquote>
+          <p class="trips-quote m-text-4">“Encrypted tenant vaults, Supabase Row-Level Security, and idempotent webhook queues for WhatsApp Cloud API.”</p>
+          <footer class="m-text-7">ReplySync · Multi-tenant SaaS</footer>
+        </blockquote>
+      </li>
+      <li class="trips-cell trips-cell--centre"><img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=720" alt="Developer writing code on a laptop" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="trips-cell"><img src="https://images.pexels.com/photos/37880101/pexels-photo-37880101.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="Minimal engineering desk visual" width="1200" height="1500" loading="lazy" decoding="async"></li>
+      <li class="trips-cell"><img src="https://images.pexels.com/photos/5466236/pexels-photo-5466236.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="Developer analyzing output on screen" width="1200" height="800" loading="lazy" decoding="async"></li>
+      <li class="trips-cell trips-cell--quote m-surface">
+        <blockquote>
+          <p class="trips-quote m-text-4">“Deterministic on-device Red-Flag triage paired with 7-language voice guidance and offline caching.”</p>
+          <footer class="m-text-7">HealthLens · AI Healthcare PWA</footer>
+        </blockquote>
+      </li>
+      <li class="trips-cell"><img src="https://images.pexels.com/photos/34804007/pexels-photo-34804007.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="Modern tech architecture visual" width="1200" height="800" loading="lazy" decoding="async"></li>
+    </ul>
+  </div><div class="trips-stage-room-space" aria-hidden="true" hidden></div></div>
+</section>
+<section id="faq" class="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="faq-side">
+    <h2 id="faq-title" class="m-text-2" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Questions people ask</h2>
+    <figure class="faq-photo" data-8b-motion="window" data-8b-enter="96%"><picture><source srcset="binod-campus.webp" type="image/webp"><img src="binod-campus.jpg" alt="Binod Bishwakarma in a classroom at university" width="1200" height="1200" loading="lazy" decoding="async"></picture></figure>
+  </div>
+  <div class="faq-list" data-8b-items>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">Are you open to internships or collaborations?</summary>
+      <p class="m-text-7">Yes. I’m actively seeking AI/ML and Full-Stack Engineering internships, and I take on select product builds through BuildWithBinod.</p>
+    </details>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">What stack do you reach for first?</summary>
+      <p class="m-text-7">Next.js App Router, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL with pgvector, Supabase (Auth &amp; RLS), Docker, and vLLM for serving.</p>
+    </details>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">Where can I try Prism Review?</summary>
+      <p class="m-text-7">Run the live demo on Hugging Face Spaces, inspect the code on GitHub, or explore the 120-PR prism-review-benchmark dataset directly.</p>
+    </details>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">Do you build end-to-end or only AI pipelines?</summary>
+      <p class="m-text-7">End-to-end. I handle data prep, fine-tuning or RAG, FastAPI services, database isolation, frontend UX, offline caching, and deployment.</p>
+    </details>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">Where are you based?</summary>
+      <p class="m-text-7">Bengaluru, Karnataka, India (IST). I’m comfortable collaborating across time zones remotely or in person in Bengaluru.</p>
+    </details>
+    <details class="faq-item m-surface">
+      <summary class="m-text-4">What are you learning right now?</summary>
+      <p class="m-text-7">Model Context Protocol (MCP), autonomous multi-agent systems, distributed systems, high-scale system design, and data structures &amp; algorithms.</p>
+    </details>
+  </div>
+</section>
+<section id="visit" class="visit" data-8b-section="visit" aria-labelledby="visit-title">
+  <div class="visit-frame"><div class="visit-zoom"><picture><source srcset="binod-visit.webp" type="image/webp"><img src="binod-visit.jpg" alt="Black-and-white portrait of Binod Bishwakarma wearing a jacket" width="1600" height="1597" loading="lazy" decoding="async"></picture></div></div>
+  <div class="visit-card m-surface">
+    <h2 id="visit-title" class="m-text-2">Let’s build something real.</h2>
+    <dl class="visit-details">
+      <div><dt class="m-text-5">Location</dt><dd>Bengaluru, Karnataka, India</dd></div>
+      <div><dt class="m-text-5">Status</dt><dd>Seeking AI &amp; Full-Stack Internships · Open to select freelance projects.</dd></div>
+      <div><dt class="m-text-5">Email</dt><dd><a class="m-link" href="mailto:binodbishwakarama@gmail.com">binodbishwakarama@gmail.com</a></dd></div>
+    </dl>
+    <div class="visit-actions">
+      <a class="m-btn" href="mailto:binodbishwakarama@gmail.com?subject=Portfolio%20enquiry"><span class="m-btn__label">Email me</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+      <a class="m-link visit-map" href="resume.pdf" download="Binod_Bishwakarma_Resume.pdf">Download resume</a>
+      <a class="m-link visit-map" href="https://huggingface.co/spaces/Vinod8848/prism-review" target="_blank" rel="noopener noreferrer">Try Prism Review</a>
+    </div>
+  </div>
+</section>
+<dialog id="case-study" class="cs-dialog" aria-labelledby="cs-title"><div class="cs-dialog__scroll"><div class="cs-dialog__top"><div><div class="cs-dialog__meta"><span class="m-badge" id="cs-period"></span><span class="m-badge" id="cs-cat"></span></div><h2 id="cs-title" class="cs-dialog__title"></h2><p id="cs-sub" class="cs-dialog__sub"></p></div><button type="button" class="cs-dialog__close" id="cs-close" aria-label="Close case study"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="cs-dialog__media"><img id="cs-img" src="" alt="" width="1200" height="675" decoding="async"></div><p id="cs-desc" class="cs-dialog__desc"></p><h3 class="cs-dialog__h">Engineering highlights</h3><ul id="cs-highlights" class="cs-dialog__list"></ul><div id="cs-tags" class="cs-dialog__tags"></div><div id="cs-actions" class="cs-dialog__actions"></div></div></dialog>
+</main>
+<footer id="footer" class="foot" data-8b-section="footer">
+  <div class="foot-top">
+    <form class="foot-form" action="mailto:binodbishwakarama@gmail.com" method="get" data-form-endpoint="" novalidate>
+      <label class="foot-form__label m-text-4" for="foot-email">Drop your email to start a conversation</label>
+      <div class="foot-form__row">
+        <input id="foot-email" class="m-field" type="email" name="email" autocomplete="email" placeholder="you@company.com" required>
+        <button class="m-btn" type="submit"><span class="m-btn__label">Say hello</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></button>
+      </div>
+      <div class="foot-form__actions"><button type="button" class="copy-email-btn" data-copy-email="binodbishwakarama@gmail.com">Copy email</button><p class="foot-form__msg m-text-8" role="status" aria-live="polite" data-done="Opening your mail client — or copy binodbishwakarama@gmail.com directly." data-invalid="Please enter a valid email address." data-sent="Message received! I will reply soon."></p></div>
+    </form>
+    <ul class="foot-links social-row" aria-label="Social platforms">
+      <li><a class="social-pill social-pill--github" href="https://github.com/binodbishwakarama-max" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg><span>GitHub</span></a></li>
+      <li><a class="social-pill social-pill--linkedin" href="https://linkedin.com/in/binodbishwakarama" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-linkedin"/></svg><span>LinkedIn</span></a></li>
+      <li><a class="social-pill social-pill--instagram" href="https://www.instagram.com/buildwithbinod/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-instagram"/></svg><span>Instagram</span></a></li>
+      <li><a class="social-pill social-pill--youtube" href="https://www.youtube.com/channel/UC-XwEdS8YNQbaM4HCs3PyMQ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-youtube"/></svg><span>YouTube</span></a></li>
+      <li><a class="social-pill social-pill--x" href="https://x.com/imBinodB" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-x"/></svg><span>X</span></a></li>
+    </ul>
+  </div>
+  <p class="foot-word m-text-3" style="--len:5" data-8b-motion="rise" data-8b-split="lines" data-8b-enter="96%">Binod</p>
+  <div class="foot-legal m-text-8">
+    <p>© 2026 Binod Bishwakarma. All rights reserved.</p>
+    <p>Bengaluru, India · AI/ML &amp; Full-Stack Engineering.</p>
+  </div>
+</footer>
+
+<script data-8b-part="section-script:interactions">
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(pointer: fine)').matches;
+
+  // 1. Compositor-friendly top scroll progress hairline
+  if (!reduced) {
+    let raf = 0;
+    const setProgress = () => {
+      raf = 0;
+      const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+      const p = Math.min(1, Math.max(0, scrollY / max));
+      document.documentElement.style.setProperty('--scroll-p', p.toFixed(4));
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(setProgress); };
+    addEventListener('scroll', onScroll, { passive: true });
+    addEventListener('resize', onScroll, { passive: true });
+    setProgress();
+  }
+
+  // 2. Subtle magnetic cursor pull on buttons (fine pointers, no reduced motion)
+  if (fine && !reduced) {
+    document.querySelectorAll('.m-btn, .m-round, .social-pill, .hero-social').forEach(btn => {
+      const strength = btn.matches('.m-round, .hero-social') ? 0.22 : 0.14;
+      const max = btn.matches('.m-round, .hero-social') ? 4 : 5;
+      btn.addEventListener('pointermove', e => {
+        const r = btn.getBoundingClientRect();
+        const x = Math.max(-max, Math.min(max, (e.clientX - (r.left + r.width / 2)) * strength));
+        const y = Math.max(-max, Math.min(max, (e.clientY - (r.top + r.height / 2)) * strength));
+        btn.style.setProperty('--mag-x', x.toFixed(2) + 'px');
+        btn.style.setProperty('--mag-y', y.toFixed(2) + 'px');
+      }, { passive: true });
+      btn.addEventListener('pointerleave', () => {
+        btn.style.removeProperty('--mag-x');
+        btn.style.removeProperty('--mag-y');
+      }, { passive: true });
+    });
+
+    // 3. Cursor-following radial spotlight on flagship cards
+    document.querySelectorAll('#packs .pack').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left).toFixed(1) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top).toFixed(1) + 'px');
+      }, { passive: true });
+    });
+  }
+
+  // 4. Flagship view lens switcher with smooth spring pop
+  const packs = document.querySelector('#packs');
+  if (packs) {
+    const update = animate => {
+      const picked = packs.querySelector('input[name="pack-nights"]:checked');
+      if (!picked) return;
+      const key = 'price' + picked.value;
+      packs.querySelectorAll('data[data-price-2]').forEach(el => {
+        const val = el.dataset[key];
+        if (!val || el.textContent === val) return;
+        el.textContent = val;
+        el.value = val;
+        if (animate && !reduced && el.animate) {
+          el.animate(
+            [
+              { opacity: 0, transform: 'translateY(6px)' },
+              { opacity: 1, transform: 'translateY(0)' }
+            ],
+            { duration: 320, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+          );
+        }
+      });
+    };
+    packs.addEventListener('change', event => {
+      if (event.target.matches('input[name="pack-nights"]')) update(true);
+    });
+    update(false);
+  }
+
+  // 5. Accessible footer mailto handoff form
+
+  const form = document.querySelector('#footer .foot-form');
+  if (form) {
+    const input = form.querySelector('#foot-email');
+    const msg = form.querySelector('.foot-form__msg');
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const from = input.value.trim();
+      if (!from || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(from)) {
+        msg.textContent = msg.dataset.invalid || 'Please enter a valid email address.';
+        input.focus();
+        return;
+      }
+      const subject = encodeURIComponent('Portfolio enquiry');
+      const body = encodeURIComponent('Hi Binod,\n\nReach me back at ' + from + '.\n\n');
+      msg.textContent = msg.dataset.done || 'Opening your mail client.';
+      const endpoint = form.dataset.formEndpoint;
+      if (endpoint) {
+        fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ email: from, subject: 'Portfolio enquiry' }) })
+          .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); msg.textContent = msg.dataset.sent || 'Message sent!'; input.value = ''; })
+          .catch(() => { msg.textContent = msg.dataset.done; });
+        return;
+      }
+      window.location.href = 'mailto:binodbishwakarama@gmail.com?subject=' + subject + '&body=' + body;
+    });
+  }
+
+  // 6. Case study modal controller (real project data from build-with-binod-portfolio.vercel.app)
+  const PROJECTS = {
+    prism: {
+      title: 'Prism Review',
+      subtitle: 'Open-Source AI Code Review System',
+      period: '2025 – Present',
+      category: 'Flagship · AI/RAG',
+      image: 'prism-platform-ui.webp',
+      alt: 'Prism Review live platform UI',
+      description: 'An open-source AI-assisted code review system designed to reduce false positives in automated code analysis. Combines fine-tuning, hybrid code retrieval, finding verification, and quantized inference.',
+      highlights: [
+        'Fine-tuned Qwen2.5-Coder-7B with QLoRA (4-bit NF4 base + LoRA adapters) including clean-PR negative examples to suppress noise.',
+        'Engineered hybrid retrieval blending BM25 keyword search and dense embeddings via Reciprocal Rank Fusion (RRF) over .prism/standards.yml.',
+        'Deployed AWQ 4-bit quantized weights on vLLM (5.8 GB VRAM footprint, 40.5ms p50 serving latency).',
+        'Added a second-pass diff verification stage and open-sourced the 120-PR prism-review-benchmark evaluation dataset (0.9304 F1).'
+      ],
+      tags: ['Python', 'Qwen2.5-Coder-7B', 'AWQ 4-Bit', 'BM25 + Dense RRF', 'vLLM', 'FastAPI'],
+      liveUrl: 'https://huggingface.co/spaces/Vinod8848/prism-review',
+      githubUrl: 'https://github.com/binodbishwakarama-max/codeagent',
+      datasetUrl: 'https://huggingface.co/datasets/Vinod8848/prism-review-benchmark'
+    },
+    replysync: {
+      title: 'ReplySync',
+      subtitle: 'Multi-Tenant WhatsApp CRM',
+      period: '2025',
+      category: 'SaaS · Full-Stack',
+      image: 'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=960',
+      alt: 'ReplySync multi-tenant CRM workspace',
+      description: 'A multi-tenant WhatsApp CRM and business automation platform featuring encrypted tenant vaults, asynchronous webhook ingestion, and automated drip follow-up workflows.',
+      highlights: [
+        'Built strict multi-tenant data isolation using encrypted tenant credential vaults and Supabase Row-Level Security (RLS).',
+        'Engineered an asynchronous webhook ingestion queue with idempotency guards and rate-limiting backpressure for WhatsApp Cloud API events.',
+        'Implemented automated drip follow-up workflows, subscription billing, and delivery/conversion analytics.'
+      ],
+      tags: ['Next.js', 'Supabase RLS', 'WhatsApp API', 'SaaS', 'FastAPI'],
+      liveUrl: 'https://aiautomation-two.vercel.app/',
+      githubUrl: 'https://github.com/binodbishwakarama-max/aiautomation'
+    },
+    healthlens: {
+      title: 'HealthLens',
+      subtitle: 'Multilingual AI Healthcare PWA',
+      period: '2024 – 2025',
+      category: 'AI Healthcare · PWA',
+      image: 'https://images.pexels.com/photos/5207089/pexels-photo-5207089.jpeg?auto=compress&cs=tinysrgb&w=960',
+      alt: 'HealthLens multilingual healthcare interface',
+      description: 'An AI-powered healthcare platform improving access to basic health guidance for rural and underserved communities with multilingual voice and chat support.',
+      highlights: [
+        'Built a deterministic on-device Red-Flag Emergency Engine to catch critical symptoms immediately without waiting on LLM latency.',
+        'Delivered 7-language multilingual voice and chat guidance tuned for accessible primary health workflows.',
+        'Integrated offline-first Service Workers and IndexedDB caching for intermittent rural connectivity.'
+      ],
+      tags: ['AI Healthcare', 'PWA', 'Voice AI', 'FastAPI', 'Python', 'LLMs'],
+      liveUrl: 'https://aihealth-ijnb.vercel.app/',
+      githubUrl: 'https://github.com/binodbishwakarama-max/Aihealth'
+    },
+    mindflow: {
+      title: 'MindFlow',
+      subtitle: 'Adaptive AI Study Platform',
+      period: '2025',
+      category: 'RAG · EdTech',
+      image: 'https://images.pexels.com/photos/33936499/pexels-photo-33936499.jpeg?auto=compress&cs=tinysrgb&w=960',
+      alt: 'MindFlow adaptive study platform',
+      description: 'An AI-powered learning platform transforming study materials and PDFs into personalized quizzes, flashcards, and adaptive spaced-repetition workflows.',
+      highlights: [
+        'Implemented pgvector dense semantic similarity search in PostgreSQL across chunked PDF and lecture embeddings.',
+        'Built automated quiz and flashcard generation pipelines grounded in uploaded study materials.',
+        'Designed spaced-repetition scheduling that adapts question difficulty to learner performance curves.'
+      ],
+      tags: ['RAG', 'pgvector', 'LLMs', 'Next.js', 'Python'],
+      liveUrl: 'https://www.mindflowlearn.co.in/',
+      githubUrl: 'https://github.com/binodbishwakarama-max/Aistudy'
+    },
+    smartnews: {
+      title: 'SmartNews',
+      subtitle: 'NLP News Intelligence Pipeline',
+      period: '2025',
+      category: 'NLP · Full-Stack',
+      image: 'https://images.pexels.com/photos/11366392/pexels-photo-11366392.jpeg?auto=compress&cs=tinysrgb&w=960',
+      alt: 'SmartNews NLP news intelligence pipeline',
+      description: 'A news intelligence platform powered by NLP and AI for semantic search, real-time content discovery, and automated article summarization.',
+      highlights: [
+        'Built scheduled background aggregation workers feeding an automated NLP topic classification pipeline.',
+        'Added cosine-similarity duplicate detection to filter syndicated rewrites before indexing.',
+        'Delivered concise executive summaries alongside semantic search in a containerized FastAPI + React stack.'
+      ],
+      tags: ['NLP', 'Python', 'FastAPI', 'Docker', 'React'],
+      liveUrl: 'https://smartnewsap.vercel.app/',
+      githubUrl: 'https://github.com/binodbishwakarama-max/smartnews'
+    },
+    attendance: {
+      title: 'Class Attendance Tracker',
+      subtitle: 'Offline-First Academic PWA',
+      period: '2025',
+      category: 'PWA · Local Sync',
+      image: 'https://images.pexels.com/photos/7742816/pexels-photo-7742816.jpeg?auto=compress&cs=tinysrgb&w=960',
+      alt: 'Class Attendance Tracker offline PWA',
+      description: 'A digital attendance management system for students and educators with offline-first PWA support, local data synchronization, and intuitive class workflows.',
+      highlights: [
+        'Engineered instant offline-first attendance tracking with zero backend dependency and deterministic local storage sync.',
+        'Built fast mobile-first session workflows to log classes, thresholds, and minimum attendance targets cleanly.'
+      ],
+      tags: ['PWA', 'Offline First', 'Local Sync', 'JavaScript'],
+      liveUrl: 'https://binodbishwakarama-max.github.io/attendance-tracker/',
+      githubUrl: 'https://github.com/binodbishwakarama-max/attendance-tracker'
+    }
+  };
+
+  const dlg = document.querySelector('#case-study');
+  if (dlg && typeof dlg.showModal === 'function') {
+    let lastTrigger = null;
+    const openCS = (id, trigger) => {
+      const p = PROJECTS[id];
+      if (!p) return;
+      lastTrigger = trigger || null;
+      dlg.querySelector('#cs-period').textContent = p.period;
+      dlg.querySelector('#cs-cat').textContent = p.category;
+      dlg.querySelector('#cs-title').textContent = p.title;
+      dlg.querySelector('#cs-sub').textContent = p.subtitle;
+      const img = dlg.querySelector('#cs-img');
+      img.src = p.image;
+      img.alt = p.alt;
+      dlg.querySelector('#cs-desc').textContent = p.description;
+      const ul = dlg.querySelector('#cs-highlights');
+      ul.innerHTML = p.highlights.map(h => '<li>' + h + '</li>').join('');
+      const tags = dlg.querySelector('#cs-tags');
+      tags.innerHTML = p.tags.map(t => '<span class="m-badge">' + t + '</span>').join('');
+      const actions = dlg.querySelector('#cs-actions');
+      const btns = [];
+      if (p.liveUrl) btns.push('<a class="m-btn" href="' + p.liveUrl + '" target="_blank" rel="noopener noreferrer"><span class="m-btn__label">Live demo</span><span class="m-btn__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>');
+      if (p.githubUrl) btns.push('<a class="m-link" href="' + p.githubUrl + '" target="_blank" rel="noopener noreferrer">GitHub source</a>');
+      if (p.datasetUrl) btns.push('<a class="m-link" href="' + p.datasetUrl + '" target="_blank" rel="noopener noreferrer">Benchmark dataset</a>');
+      actions.innerHTML = btns.join('');
+      dlg.showModal();
+    };
+    document.querySelectorAll('[data-project]').forEach(card => {
+      card.addEventListener('click', e => {
+        if (e.target.closest('a, button')) return;
+        openCS(card.dataset.project, card);
+      });
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          if (e.target.closest('a, button')) return;
+          e.preventDefault();
+          openCS(card.dataset.project, card);
+        }
+      });
+    });
+    dlg.querySelector('#cs-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', () => { if (lastTrigger) lastTrigger.focus(); });
+  }
+
+  // 7. One-click copy email button
+  document.querySelectorAll('[data-copy-email]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const email = btn.dataset.copyEmail;
+      try { await navigator.clipboard.writeText(email); } catch {}
+      const prev = btn.textContent;
+      btn.textContent = 'Copied email!';
+      setTimeout(() => { btn.textContent = prev; }, 2200);
+    });
+  });
+})();
+</script>
+<script data-8b-part="8b">
+(() => {
+const root = document.documentElement;
+const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
+&& CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
+const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
+const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const measures = new Set();
+let queued = false;
+const measure = fn => { measures.add(fn); guard('measure', fn); };
+const remeasure = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; measures.forEach(fn => guard('measure', fn)); }); };
+const box = element => {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+};
+let settled;
+window.motionReady = new Promise(resolve => { settled = resolve; });
+
+ready(() => {
+if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+const n = Math.max(0, parseInt(count, 10) || 0);
+const sources = mode === 'children' ? [...element.children] : [element];
+const clean = copy => {
+copy.removeAttribute('data-8b-copies');
+copy.setAttribute('aria-hidden', 'true');
+copy.setAttribute('inert', '');
+copy.classList.add('is-copy');
+[copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
+[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
+if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
+};
+sources.forEach(source => { source.style.setProperty('--copy', 0); source.style.setProperty('--copies', n); });
+let anchor = element;
+for (let k = 1; k <= n; k++) {
+const made = sources.map(source => { const copy = source.cloneNode(true); clean(copy); copy.style.setProperty('--copy', k); return copy; });
+if (mode === 'children') element.append(...made);
+else { anchor.after(made[0]); anchor = made[0]; }
+}
+}));
+
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts.ready.then(remeasure);
+addEventListener('load', remeasure);
+
+guard('box', () => {
+const boxes = [...document.querySelectorAll('[data-8b-box]')];
+measure(() => {
+const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
+for (const element of boxes) {
+const section = element.closest('[data-8b-section]') || root;
+if (!bases.has(section)) bases.set(section, box(section));
+const own = box(element), base = bases.get(section);
+const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
+for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+const [name, where] = token.split('@');
+const target = where === 'section' ? section : where === 'html' ? root : element;
+for (const [key, value] of Object.entries(values)) {
+const rounded = Math.round(value * 100) / 100;
+writes.push([target, `--${name}-${key}`, rounded + 'px'], [target, `--${name}-${key}-n`, rounded]);
+}
+}
+}
+for (const [target, name, value] of writes) target.style.setProperty(name, value);
+});
+});
+
+if (live && matchMedia('(pointer: fine)').matches) guard('wheel', () => {
+let target = scrollY, current = scrollY, last = 0, running = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== root; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (event.ctrlKey || document.querySelector(':popover-open') || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(root.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+});
+
+if (live) guard('enter', () => {
+const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+let checking = false;
+const check = () => {
+checking = false;
+pending = pending.filter(item => { const out = item.y >= scrollY + innerHeight * item.at; item.element.classList.toggle('is-in', !out); return out || item.back; });
+};
+const queue = () => { if (!checking) { checking = true; requestAnimationFrame(check); } };
+measure(() => { pending.forEach(item => { item.y = box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+});
+
+if (live) guard('split', () => {
+sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
+const split = element => {
+const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
+const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
+while (walker.nextNode()) texts.push(walker.currentNode);
+let index = 0;
+for (const node of texts) {
+const fragment = document.createDocumentFragment();
+for (const piece of node.data.split(/(\s+)/)) {
+if (!piece) continue;
+if (/^\s+$/.test(piece)) { fragment.append(piece); continue; }
+const word = span('w');
+if (mode === 'chars') {
+word.setAttribute('aria-hidden', 'true');
+for (const part of segmenter.segment(piece)) { const c = span('c', part.segment); c.style.setProperty('--i', index++); word.append(c); }
+} else { word.textContent = piece; if (mode === 'words') word.style.setProperty('--i', index++); }
+fragment.append(word);
+}
+node.replaceWith(fragment);
+}
+if (mode === 'chars') element.append(span('kit-sr', element.textContent.replace(/\s+/g, ' ').trim()));
+if (mode === 'lines') {
+const lines = [];
+let top = null;
+for (const child of [...element.childNodes]) {
+const probe = child.nodeType === 1 ? child : null;
+const y = probe ? probe.getBoundingClientRect().top : top;
+if (probe && (top === null || Math.abs(y - top) > 2)) { lines.push([]); top = y; }
+if (!lines.length) lines.push([]);
+lines.at(-1).push(child);
+}
+lines.forEach((nodes, i) => { const line = span('line'), inner = span('line__in'); line.style.setProperty('--i', i); nodes[0].before(line); inner.append(...nodes); line.append(inner); });
+index = lines.length;
+widths.set(element, element.clientWidth);
+}
+element.style.setProperty('--n', index);
+if (again) element.getAnimations({ subtree: true }).forEach(animation => { if (animation.timeline === document.timeline) try { animation.finish(); } catch {} });
+};
+const pending = [];
+let busy = false;
+const drain = () => {
+if (busy) return;
+const element = pending.shift();
+if (!element) return;
+busy = true;
+setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
+};
+const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
+document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+});
+
+if (live) guard('loops', () => {
+sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+const seen = new Set(), loops = new Map(), started = new Set();
+let looking = false;
+const watch = new IntersectionObserver(entries => {
+entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
+loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+});
+const look = animations => animations.forEach(animation => {
+const element = animation.effect?.target;
+if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
+const section = element.closest('[data-8b-section],section,header,footer') || element;
+loops.set(element, section); watch.observe(element); watch.observe(section);
+});
+look(document.getAnimations());
+addEventListener('load', () => look(document.getAnimations()));
+document.addEventListener('animationstart', event => {
+started.add(event.target);
+if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; started.forEach(element => look(element.getAnimations({ subtree: true }))); started.clear(); }); }
+}, true);
+});
+
+document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+let after = 0, last = scrollY, travel = 0, frame = 0;
+measure(() => {
+const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
+else if (/px$|^\d/.test(value)) after = parseFloat(value);
+else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
+});
+const update = () => {
+frame = 0;
+const y = scrollY, dy = y - last;
+last = y;
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
+travel += dy;
+if (travel > 6) bar.setAttribute('data-8b-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+};
+addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
+bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+update();
+}));
+
+document.addEventListener('click', event => {
+const link = event.target.closest?.('a[href]');
+const open = link?.closest(':popover-open');
+if (open) open.hidePopover();
+});
+
+if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(settled))); else settled();
+});
+})();
+</script>
+</body>
+</html>
