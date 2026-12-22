@@ -1,6 +1,6 @@
 # Binod Bishwakarma — Portfolio
 
-**Live:** https://binod-portfolio-plum.vercel.app/
+**Live:** https://binodbishwakarma.vercel.app/
 
 Single-file personal portfolio for **Binod Bishwakarma**, AI/ML & Full-Stack Engineer based in Bengaluru, India. Built with zero frameworks and zero external JavaScript libraries — just clean HTML, CSS scroll-driven animations, progressive Liquid Glass polish, and optimized WebP assets.
 
